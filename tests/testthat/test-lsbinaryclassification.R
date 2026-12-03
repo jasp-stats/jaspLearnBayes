@@ -168,8 +168,8 @@ options$varyingThresholdChains <- 2
 
 options$setSeed <- TRUE
 options$seed <- 1
-options(BINARY_CLASSIFICATION_SAMPLES = "bc-data-samples.Rds")
-options(BINARY_CLASSIFICATION_SUMMARY_BY_THRESHOLD = "bc-data-summary-by-threshold.Rds")
+options(BINARY_CLASSIFICATION_SAMPLES = normalizePath(testthat::test_path("bc-data-samples.Rds")))
+options(BINARY_CLASSIFICATION_SUMMARY_BY_THRESHOLD = normalizePath(testthat::test_path("bc-data-summary-by-threshold.Rds")))
 set.seed(1)
 # temporarily replace functions that rely on JAGS to avoid seed issues
 testthat::with_mocked_bindings(
