@@ -3,7 +3,8 @@
   if (is.null(targetFile))
     stop("BINARY_CLASSIFICATION_SAMPLES is not set!", domain = NA)
 
-  return(readRDS(testthat::test_path(targetFile)))
+  # absolute path: jaspBase changes the working directory while the analysis runs
+  return(readRDS(targetFile))
 }
 
 
@@ -12,5 +13,6 @@
   if (is.null(targetFile))
     stop("BINARY_CLASSIFICATION_SUMMARY_BY_THRESHOLD is not set!", domain = NA)
 
-  return(readRDS(testthat::test_path(targetFile)))
+  # absolute path: jaspBase changes the working directory while the analysis runs
+  return(readRDS(targetFile))
 }
