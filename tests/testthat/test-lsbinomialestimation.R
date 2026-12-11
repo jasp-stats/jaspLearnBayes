@@ -1463,25 +1463,25 @@ context("Learn Bayes - Binomial Estimation")
   options$posteriorPredictionDistributionPlotPredictionsTable <- FALSE
   options$posteriorPredictionSummaryTablePointEstimate <- "mean"
   options$models <- list(list(name = "Models 1", betaPriorAlpha = "0.5", betaPriorBeta = "50000",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "1", truncationLower = 0, truncationUpper = 1),
                          list(name = "Models 2", betaPriorAlpha = "2", betaPriorBeta = "2",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "2", truncationLower = 0, truncationUpper = 1),
                          list(name = "Models 3", betaPriorAlpha = "0.5", betaPriorBeta = "0.5",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "3", truncationLower = 0, truncationUpper = 1),
                          list(name = "Models 4", betaPriorAlpha = "3", betaPriorBeta = "4",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0.2, truncationUpper = 0.6),
+                              spikePoint = "0.5", type = "beta", value = "4", truncationLower = 0.2, truncationUpper = 0.6),
                          list(name = "Models 5", betaPriorAlpha = "0.001", betaPriorBeta = "0.001",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "5", truncationLower = 0, truncationUpper = 1),
                          list(name = "Models 6", betaPriorAlpha = "8", betaPriorBeta = "85",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0.47, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "6", truncationLower = 0.47, truncationUpper = 1),
                          list(name = "Models 7", betaPriorAlpha = "1e20", betaPriorBeta = "0.5",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "7", truncationLower = 0, truncationUpper = 1),
                          list(name = "Models 8", betaPriorAlpha = "0.5", betaPriorBeta = "0.999999",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "8", truncationLower = 0, truncationUpper = 1),
                          list(name = "Models 9", betaPriorAlpha = "3", betaPriorBeta = "1e13",
-                              spikePoint = "0.5", type = "beta", value = "", truncationLower = 0, truncationUpper = 1),
+                              spikePoint = "0.5", type = "beta", value = "9", truncationLower = 0, truncationUpper = 1),
                          list(name = "Models Point", betaPriorAlpha = "1", betaPriorBeta = "1",
-                              spikePoint = "0.5", type = "spike", value = "", truncationLower = 0, truncationUpper = 1))
+                              spikePoint = "0.5", type = "spike", value = "10", truncationLower = 0, truncationUpper = 1))
   set.seed(1)
   results <- jaspTools::runAnalysis("LSbinomialestimation", "debug.csv", options)
 
