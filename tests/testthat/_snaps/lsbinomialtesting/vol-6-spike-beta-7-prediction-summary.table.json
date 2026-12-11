@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "Hypothesis Spike",
+      "posterior": "spike at 0.5",
+      "posteriorEst": 0.5,
+      "predictive": "binomial(10, 0.5)",
+      "predictiveEst": 5,
+      "prob": 0.1815264480240675
+    },
+    {
+      "hypothesis": "Hypothesis Beta",
+      "posterior": "beta(21, 41)",
+      "posteriorEst": 0.3387096774193548,
+      "predictive": "beta-binomial(10, 21, 41)",
+      "predictiveEst": 3.3870967741935485,
+      "prob": 0.8184735519759321
+    },
+    {
+      "hypothesis": "Marginal",
+      "posterior": "",
+      "posteriorEst": 0.36798813677807524,
+      "predictive": "",
+      "predictiveEst": 3.6798813677807525,
+      "prob": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The prediction for 10 observation(s) is based on 20 success(es) and 40 failure(s)"
+    }
+  ],
+  "name": "containerPredictions_predictionsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "posterior",
+        "title": "Posterior (θ)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prob",
+        "title": "P(H|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posteriorEst",
+        "title": "Posterior Mean",
+        "type": "number"
+      },
+      {
+        "name": "predictive",
+        "title": "Prediction (Successes)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "predictiveEst",
+        "title": "Prediction Mean",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": ""
+}

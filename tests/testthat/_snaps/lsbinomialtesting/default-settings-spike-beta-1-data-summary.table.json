@@ -1,0 +1,45 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "counts": 20,
+      "proportion": 0.3333333333333333,
+      "variable": "Successes"
+    },
+    {
+      "counts": 40,
+      "proportion": 0.6666666666666666,
+      "variable": "Failures"
+    },
+    {
+      "counts": 60,
+      "proportion": "",
+      "variable": "Total"
+    }
+  ],
+  "footnotes": [],
+  "name": "summaryContainer_summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "counts",
+        "title": "Counts",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Data Summary"
+}
