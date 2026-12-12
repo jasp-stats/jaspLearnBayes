@@ -12,7 +12,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -198,7 +197,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -372,7 +370,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Spike"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -546,7 +543,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Spike"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -720,7 +716,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Spike"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -888,7 +883,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Beta"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- "Hypothesis Spike"
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -954,7 +948,6 @@ context("Learn Bayes - Binomial Testing")
   options$posteriorPredictionDistributionPlotType <- "marginal"
   options$posteriorPredictionDistributionPlotConditionalCiType <- "central"
   options$posteriorPredictionDistributionPlotConditionalCiUpper <- 1
-  options$posteriorPredictionDistributionPlotIndividualCiType <- "joint"
   options$priorPredictivePerformanceDistributionPlotType <- "joint"
   options$priorPredictivePerformanceDistributionPlotConditionalCiType <- "central"
   options$priorPredictivePerformanceDistributionPlotConditionalCiUpper <- 1
@@ -1055,7 +1048,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Beta"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- "Hypothesis Spike"
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1121,7 +1113,6 @@ context("Learn Bayes - Binomial Testing")
   options$posteriorPredictionDistributionPlotType <- "marginal"
   options$posteriorPredictionDistributionPlotConditionalCiType <- "central"
   options$posteriorPredictionDistributionPlotConditionalCiUpper <- 1
-  options$posteriorPredictionDistributionPlotIndividualCiType <- "joint"
   options$priorPredictivePerformanceDistributionPlotConditionalCiType <- "central"
   options$priorPredictivePerformanceDistributionPlotConditionalCiUpper <- 1
   options$priorPredictivePerformanceDistributionPlot <- FALSE
@@ -1203,7 +1194,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Beta"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- "Hypothesis Spike"
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1269,7 +1259,6 @@ context("Learn Bayes - Binomial Testing")
   options$posteriorPredictionDistributionPlotType <- "marginal"
   options$posteriorPredictionDistributionPlotConditionalCiType <- "central"
   options$posteriorPredictionDistributionPlotConditionalCiUpper <- 1
-  options$posteriorPredictionDistributionPlotIndividualCiType <- "joint"
   options$priorPredictivePerformanceDistributionPlotConditionalCiType <- "central"
   options$priorPredictivePerformanceDistributionPlotConditionalCiUpper <- 1
   options$priorPredictivePerformanceDistributionPlot <- FALSE
@@ -1335,7 +1324,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1501,7 +1489,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1667,7 +1654,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1804,7 +1790,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""

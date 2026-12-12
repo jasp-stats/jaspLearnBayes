@@ -10,7 +10,7 @@ options$ciLevel                          <- 0.95
 options$min                              <- 3
 options$max                              <- 3.2
 options$highlight                        <- TRUE
-options$showNeedlePlot                   <- TRUE
+options$needlePlot                       <- TRUE
 options$priorPosteriorProportion         <- TRUE
 options$priorPosteriorPi                 <- TRUE
 options$needlePlotCrossingNeedlesColored <- TRUE

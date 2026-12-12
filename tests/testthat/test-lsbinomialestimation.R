@@ -4,7 +4,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -18,7 +17,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- TRUE
   options$posteriorDistributionPlotObservedProportion <- FALSE
-  options$plotsIterative <- TRUE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mean"
@@ -129,7 +127,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -143,7 +140,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- TRUE
   options$posteriorDistributionPlotObservedProportion <- TRUE
-  options$plotsIterative <- TRUE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "median"
@@ -280,7 +276,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -294,7 +289,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- TRUE
-  options$plotsIterative <- TRUE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "median"
@@ -419,7 +413,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -433,7 +426,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- TRUE
-  options$plotsIterative <- TRUE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mode"
@@ -522,7 +514,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -536,7 +527,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- TRUE
-  options$plotsIterative <- FALSE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mode"
@@ -619,7 +609,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -633,7 +622,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- TRUE
-  options$plotsIterative <- FALSE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mode"
@@ -716,7 +704,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -730,7 +717,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- TRUE
-  options$plotsIterative <- FALSE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mode"
@@ -807,7 +793,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -821,7 +806,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- TRUE
-  options$plotsIterative <- FALSE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mode"
@@ -898,7 +882,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -912,7 +895,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- TRUE
   options$posteriorDistributionPlotObservedProportion <- FALSE
-  options$plotsIterative <- TRUE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mean"
@@ -1016,7 +998,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1030,7 +1011,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 0
   options$posteriorDistributionPloPriorDistribution <- TRUE
   options$posteriorDistributionPlotObservedProportion <- FALSE
-  options$plotsIterative <- TRUE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mean"
@@ -1135,7 +1115,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "counts"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1149,7 +1128,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 3
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- FALSE
-  options$plotsIterative <- FALSE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mean"
@@ -1212,7 +1190,6 @@ context("Learn Bayes - Binomial Estimation")
 {
   options <- analysisOptions("LSbinomialestimation")
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "sequence"
   options$dataSequenceSequenceOfObservations <- "1;0;0,10,1,1,0 ,1 ,
@@ -1228,7 +1205,6 @@ context("Learn Bayes - Binomial Estimation")
   options$dataCountsSuccesses <- 3
   options$posteriorDistributionPloPriorDistribution <- FALSE
   options$posteriorDistributionPlotObservedProportion <- FALSE
-  options$plotsIterative <- FALSE
   options$sequentialAnalysisPointEstimatePlotCiBf <- 1
   options$sequentialAnalysisPointEstimatePlotCiMass <- 0.95
   options$sequentialAnalysisPointEstimatePlotType <- "mean"
