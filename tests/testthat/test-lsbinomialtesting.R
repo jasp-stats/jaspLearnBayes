@@ -12,7 +12,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -179,18 +178,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "default-settings-spike-beta-1-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(0.22178657769189, "Hypothesis Spike", -5.616913585436, 0.181526448024068,
-                                        0.5, 4.50883912997303, "Hypothesis Beta", -4.11087386417331,
-                                        0.818473551975932, 0.5))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "default-settings-spike-beta-1-testing-summary")
   })
 }
 ### more options vol. 1 (spike + beta)
@@ -203,7 +197,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -358,18 +351,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-1-spike-beta-2-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(4.50883912997304, "Hypothesis Spike", -5.616913585436, 0.181526448024068,
-                                        0.5, 1, "Hypothesis Beta", -4.11087386417331, 0.818473551975932,
-                                        0.5))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-1-spike-beta-2-testing-summary")
   })
 }
 ### more options vol. 2 (spike + beta)
@@ -382,7 +370,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Spike"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -537,18 +524,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-2-spike-beta-3-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list("",               "Hypothesis Spike", -5.616913585436,   0.181526448024068, 0.5,
-                                        1.50603972126269, "Hypothesis Beta",  -4.11087386417331, 0.818473551975932, 0.5)
-    )
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-2-spike-beta-3-testing-summary")
   })
 }
 ### more options vol. 3 (spike + beta)
@@ -561,7 +543,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Spike"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -716,18 +697,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-3-spike-beta-4-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list("",               "Hypothesis Spike", -5.616913585436,   0.181526448024068, 0.5,
-                                        1.50603972126269, "Hypothesis Beta",  -4.11087386417331, 0.818473551975932, 0.5)
-    )
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-3-spike-beta-4-testing-summary")
   })
 }
 ### more options vol. 4 (spike + beta)
@@ -740,7 +716,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Spike"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -889,18 +864,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-4-spike-beta-5-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list("",               "Hypothesis Spike", -5.616913585436,   0.181526448024068, 0.5,
-                                        1.50603972126269, "Hypothesis Beta",  -4.11087386417331, 0.818473551975932, 0.5)
-    )
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-4-spike-beta-5-testing-summary")
   })
 }
 ### more options vol. 5 (spike + beta)
@@ -913,7 +883,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Beta"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- "Hypothesis Spike"
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -979,7 +948,6 @@ context("Learn Bayes - Binomial Testing")
   options$posteriorPredictionDistributionPlotType <- "marginal"
   options$posteriorPredictionDistributionPlotConditionalCiType <- "central"
   options$posteriorPredictionDistributionPlotConditionalCiUpper <- 1
-  options$posteriorPredictionDistributionPlotIndividualCiType <- "joint"
   options$priorPredictivePerformanceDistributionPlotType <- "joint"
   options$priorPredictivePerformanceDistributionPlotConditionalCiType <- "central"
   options$priorPredictivePerformanceDistributionPlotConditionalCiUpper <- 1
@@ -1045,12 +1013,8 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Predictions table results match", {
-    table <- results[["results"]][["containerPredictions"]][["collection"]][["containerPredictions_predictionsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list("Hypothesis Spike", "spike at 0.5", 0.5,               "binomial(1, 0.5)",         0.5,               0.181526448024068,
-                                        "Hypothesis Beta",  "beta(21, 41)", 0.338709677419355, "beta-binomial(1, 21, 41)", 0.338709677419355, 0.818473551975932,
-                                        "Marginal",         "",             0.367988136778075, "",                         0.367988136778075, "")
-    )
+    table <- results[["results"]][["containerPredictions"]][["collection"]][["containerPredictions_predictionsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-5-spike-beta-6-predictions")
   })
 
   test_that("Sequential plot matches", {
@@ -1060,42 +1024,18 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Sequentail table results match", {
-    table <- results[["results"]][["containerSequentialTests"]][["collection"]][["containerSequentialTests_tableIterative"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(1, 1, 1, 1.5, 1, 2, 1.5, 1, 3, 1.875, 1, 4, 1.875, 1, 5, 1.640625,
-                                        1, 6, 2.1875, 1, 7, 1.96875, 1, 8, 1.640625, 1, 9, 2.255859375,
-                                        1, 10, 1.93359375, 1, 11, 1.571044921875, 1, 12, 2.199462890625,
-                                        1, 13, 1.8328857421875, 1, 14, 1.46630859375, 1, 15, 2.0772705078125,
-                                        1, 16, 1.6995849609375, 1, 17, 1.34550476074219, 1, 18, 1.92214965820313,
-                                        1, 19, 1.55250549316406, 1, 20, 1.21982574462891, 1, 21, 1.75349950790405,
-                                        1, 22, 1.40279960632324, 1, 23, 1.09593719244004, 1, 24, 1.58302038908005,
-                                        1, 25, 1.25710442662239, 1, 26, 0.977747887372972, 1, 27, 1.41773443669081,
-                                        1, 28, 1.11926402896643, 1, 29, 0.867429622448983, 1, 30, 1.26171581447124,
-                                        1, 31, 0.991348139941694, 1, 32, 0.7660417445004, 1, 33, 1.11714421072975,
-                                        1, 34, 0.874286773614583, 1, 35, 0.673929387994579, 1, 36, 0.984973720915149,
-                                        1, 37, 0.768279502313816, 1, 38, 0.590984232549092, 1, 39, 0.865369769089739,
-                                        1, 40, 0.673065375958685, 1, 41, 0.516818056539706, 1, 42, 0.757999816258231,
-                                        1, 43, 0.588103305717597, 1, 44, 0.450879201050157, 1, 45, 0.66222882654242,
-                                        1, 46, 0.512693285065102, 1, 47, 0.392530796377967, 1, 48, 0.577251171144071,
-                                        1, 49, 0.446057723156778, 1, 50, 0.34110296476695, 1, 51, 0.502179364795783,
-                                        1, 52, 0.387395509985322, 1, 53, 0.295927125683231, 1, 54, 0.436103132585814,
-                                        1, 55, 0.335917277802586, 1, 56, 0.256357922533554, 1, 57, 0.378127935736991,
-                                        1, 58, 0.290867642874606, 1, 59, 0.22178657769189, 1, 60))
+    table <- results[["results"]][["containerSequentialTests"]][["collection"]][["containerSequentialTests_tableIterative"]]
+    jaspTools::expect_snapshot_table(table, "vol-5-spike-beta-6-sequentail")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-5-spike-beta-6-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(-1.50603972126269, "Hypothesis Spike", -5.616913585436,   0.181526448024068, 0.5,
-                                        "",                "Hypothesis Beta",  -4.11087386417331, 0.818473551975932, 0.5)
-    )
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-5-spike-beta-6-testing-summary")
   })
 }
 ### more options vol. 6 (spike + beta)
@@ -1108,7 +1048,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Beta"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- "Hypothesis Spike"
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1174,7 +1113,6 @@ context("Learn Bayes - Binomial Testing")
   options$posteriorPredictionDistributionPlotType <- "marginal"
   options$posteriorPredictionDistributionPlotConditionalCiType <- "central"
   options$posteriorPredictionDistributionPlotConditionalCiUpper <- 1
-  options$posteriorPredictionDistributionPlotIndividualCiType <- "joint"
   options$priorPredictivePerformanceDistributionPlotConditionalCiType <- "central"
   options$priorPredictivePerformanceDistributionPlotConditionalCiUpper <- 1
   options$priorPredictivePerformanceDistributionPlot <- FALSE
@@ -1221,21 +1159,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Prediction table results match", {
-    table <- results[["results"]][["containerPlotsPredictionPosterior"]][["collection"]][["containerPlotsPredictionPosterior_tablePredictions"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(0.0183858383377217, 0, 0.0782486981654427, 0.1, 0.162489928642561,
-                                        0.2, 0.218705515050819, 0.3, 0.213656489678812, 0.4, 0.159735167414158,
-                                        0.5, 0.0926276354595948, 0.6, 0.0406987911504769, 0.7, 0.0127208338223604,
-                                        0.8, 0.00250057277861945, 0.9, 0.000230529499432729, 1))
+    table <- results[["results"]][["containerPlotsPredictionPosterior"]][["collection"]][["containerPlotsPredictionPosterior_tablePredictions"]]
+    jaspTools::expect_snapshot_table(table, "vol-6-spike-beta-7-prediction")
   })
 
   test_that("Prediction summary table match", {
-    table <- results[["results"]][["containerPredictions"]][["collection"]][["containerPredictions_predictionsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list("Hypothesis Spike", "spike at 0.5", 0.5,               "binomial(10, 0.5)",         5,                0.181526448024068,
-                                        "Hypothesis Beta",  "beta(21, 41)", 0.338709677419355, "beta-binomial(10, 21, 41)", 3.38709677419355, 0.818473551975932,
-                                        "Marginal",         "",             0.367988136778075, "",                          3.67988136778075, "")
-    )
+    table <- results[["results"]][["containerPredictions"]][["collection"]][["containerPredictions_predictionsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-6-spike-beta-7-prediction-summary")
   })
 
   test_that("Sequential plot matches", {
@@ -1245,18 +1175,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-6-spike-beta-7-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(4.50883912997304, "Hypothesis Spike", -5.616913585436, 0.181526448024068,
-                                        0.5, 1, "Hypothesis Beta", -4.11087386417331, 0.818473551975932,
-                                        0.5))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-6-spike-beta-7-testing-summary")
   })
 }
 ### more options vol. 7 (spike + beta)
@@ -1269,7 +1194,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- "Hypothesis Beta"
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- "Hypothesis Spike"
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1335,7 +1259,6 @@ context("Learn Bayes - Binomial Testing")
   options$posteriorPredictionDistributionPlotType <- "marginal"
   options$posteriorPredictionDistributionPlotConditionalCiType <- "central"
   options$posteriorPredictionDistributionPlotConditionalCiUpper <- 1
-  options$posteriorPredictionDistributionPlotIndividualCiType <- "joint"
   options$priorPredictivePerformanceDistributionPlotConditionalCiType <- "central"
   options$priorPredictivePerformanceDistributionPlotConditionalCiUpper <- 1
   options$priorPredictivePerformanceDistributionPlot <- FALSE
@@ -1382,18 +1305,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.333333333333333, "Successes", 40, 0.666666666666667, "Failures",
-                                        60, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-7-spike-beta-8-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(4.50883912997304, "Hypothesis Spike", -5.616913585436, 0.181526448024068,
-                                        0.5, 1, "Hypothesis Beta", -4.11087386417331, 0.818473551975932,
-                                        0.5))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "vol-7-spike-beta-8-testing-summary")
   })
 }
 ### output for all default settings (spike only)
@@ -1406,7 +1324,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1553,15 +1470,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.5, "Successes", 20, 0.5, "Failures", 40, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "default-settings-spike-only-9-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list("NaN", "Hypothesis 1", -2.07648042914739, 1, 1))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "default-settings-spike-only-9-testing-summary")
   })
 }
 ### output for all default settings (beta only)
@@ -1574,7 +1489,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1721,15 +1635,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.5, "Successes", 20, 0.5, "Failures", 40, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "default-settings-beta-only-10-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list("NaN", "Hypothesis 1", -3.71357206670431, 1, 1))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "default-settings-beta-only-10-testing-summary")
   })
 }
 ### some challenging plots
@@ -1742,7 +1654,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -1861,16 +1772,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.5, "Successes", 20, 0.5, "Failures", 40, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "some-challenging-plots-11-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(1, "Hypothesis 1", -5.37126513656346, 0.5, 0.5, 1, "Hypothesis 2",
-                                        -5.37126513656346, 0.5, 0.5))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "some-challenging-plots-11-testing-summary")
   })
 }
 {
@@ -1882,7 +1790,6 @@ context("Learn Bayes - Binomial Testing")
   options$priorPredictivePerformanceBfVsHypothesis <- ""
   options$sequentialAnalysisPredictivePerformancePlotBfVsHypothesis <- ""
   options$colorPalette <- "colorblind"
-  options$colorPalettePrediction <- "colorblind"
   options$dataSummary <- TRUE
   options$dataInputType <- "variable"
   options$dataSequenceSequenceOfObservations <- ""
@@ -2007,20 +1914,13 @@ context("Learn Bayes - Binomial Testing")
   })
 
   test_that("Data Summary table results match", {
-    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(20, 0.5, "Successes", 20, 0.5, "Failures", 40, "", "Total"))
+    table <- results[["results"]][["summaryContainer"]][["collection"]][["summaryContainer_summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "variable-input-12-data-summary")
   })
 
   test_that("Testing Summary table results match", {
-    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(0.0982361798125317, "Hypothesis 1", -5.37126513656346, 0.0239703559049214,
-                                        0.2, 0.0982361798125317, "Hypothesis 2", -5.37126513656346,
-                                        0.0239703559049214, 0.2, 0.0807053373343048, "Hypothesis 3",
-                                        -5.56354817204294, 0.0197773008984337, 0.2, 7.31602582186271,
-                                        "Hypothesis 4", -2.07648042914739, 0.646519010917071, 0.2, 1.60038176080074,
-                                        "Hypothesis 5", -2.89292031955249, 0.285762976374653, 0.2))
+    table <- results[["results"]][["testsContainer"]][["collection"]][["testsContainer_testsTable"]]
+    jaspTools::expect_snapshot_table(table, "variable-input-12-testing-summary")
   })
 }
 ### credible intervals that contain no point of the plotted density (jasp-stats/INTERNAL-jasp#1293)

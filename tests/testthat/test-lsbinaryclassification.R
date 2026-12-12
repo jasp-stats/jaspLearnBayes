@@ -96,15 +96,8 @@ test_that("PPV and NPV by prevalence plot matches", {
 })
 
 test_that("Confusion matrix table results match", {
-  table <- results[["results"]][["tables"]][["collection"]][["tables_confusionMatrix"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("Sensitivity", 0.8, "False negative rate", 0.2, "Positive condition",
-                                      "False negative", 0.02, "True positive", 0.08, "Prevalence",
-                                      0.1, "False positive rate", 0.2, "Specificity", 0.8, "Negative condition",
-                                      "True negative", 0.72, "False positive", 0.18, "Rareness", 0.9,
-                                      "Accuracy", 0.8, "", "", "True/Total", "Negative predictive value",
-                                      0.972972972972973, "Positive predictive value", 0.307692307692308,
-                                      "", ""))
+  table <- results[["results"]][["tables"]][["collection"]][["tables_confusionMatrix"]]
+  jaspTools::expect_snapshot_table(table, "confusion-matrix")
 })
 
 
@@ -230,72 +223,13 @@ test_that("PPV and NPV by prevalence plot matches", {
 })
 
 test_that("Confusion Matrix table results match", {
-  table <- results[["results"]][["tables"]][["collection"]][["tables_confusionMatrix"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("Sensitivity", 0.854257834228264, 0.951431844073659, 0.908459191944529,
-                                      "False negative rate", 0.0485681559263413, 0.145742165771736,
-                                      0.0915408080554712, "Positive condition", "False negative",
-                                      0.00570937390369739, 0.0180131333638601, 0.0110633305241458,
-                                      "True positive", 0.0912384152445435, 0.12969582042926, 0.10980378553446,
-                                      "Prevalence", 0.101351870668318, 0.14172979593409, 0.120867116058606,
-                                      "False positive rate", 0.444192576487119, 0.510052017259065,
-                                      0.476987019601344, "Specificity", 0.489947982740935, 0.555807423512881,
-                                      0.523012980398656, "Negative condition", "True negative", 0.429157936214345,
-                                      0.490642993581375, 0.459798001387487, "False positive", 0.389099945998821,
-                                      0.450411060204435, 0.419334882553907, "Rareness", 0.898648129331682,
-                                      0.85827020406591, 0.879132883941394, "Accuracy", 0.538540981007685,
-                                      0.599832112751126, 0.569601786921947, "", "", "", "", "True/Total",
-                                      "Negative predictive value", 0.961840387553215, 0.987803780124914,
-                                      0.976501292947063, "Positive predictive value", 0.174071092651079,
-                                      0.242715760455815, 0.20751578223418, "", "", "", ""))
+  table <- results[["results"]][["tables"]][["collection"]][["tables_confusionMatrix"]]
+  jaspTools::expect_snapshot_table(table, "confusion-matrix-2")
 })
 
 test_that("Statistics table results match", {
-  table <- results[["results"]][["tables"]][["collection"]][["tables_statistics"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.120867116058606, "Proportion of a population affected by the condition.",
-                                      0.101351870668318, 0.12064354503662, "P(Condition = positive)",
-                                      1.00006814554785, 0.0102788067584067, 24654.5326782062, "Prevalence",
-                                      0.14172979593409, 0.908459191944529, "(True positive rate) Proportion of those who are affected by the condition and are correctly tested positive.",
-                                      0.854257834228264, 0.910519844671039, "P(Test = positive | Condition = positive)",
-                                      1.00025404390256, 0.0250219064832006, 24127.3198641937, "Sensitivity",
-                                      0.951431844073659, 0.523012980398656, "(True negative rate) Proportion of those who are not affected by the condition and are correctly tested negative.",
-                                      0.489947982740935, 0.523110575423086, "P(Test = negative | Condition = negative)",
-                                      1.00000335321342, 0.0168158401738967, 24356.322155301, "Specificity",
-                                      0.555807423512881, 0.10980378553446, "Proportion of a population affected by a condition and correctly tested positive.",
-                                      0.0912384152445435, 0.109568160574591, "P(Condition = positive <unicode> Test = positive)",
-                                      1.00012276458556, 0.00983072556106431, 24411.9642126466, "True positive",
-                                      0.12969582042926, 0.419334882553907, "Proportion of a population not affected by a condition and incorrectly tested positive.",
-                                      0.389099945998821, 0.419258944643181, "P(Condition = negative <unicode> Test = positive)",
-                                      0.999979541884593, 0.0155749732821612, 24330.7885398618, "False positive",
-                                      0.450411060204435, 0.459798001387487, "Proportion of a population not affected by a condition and correctly tested negative.",
-                                      0.429157936214345, 0.459817864792174, "P(Condition = negative <unicode> Test = negative)",
-                                      1.00000906278576, 0.0157348533082046, 24449.073561607, "True negative",
-                                      0.490642993581375, 0.0110633305241458, "Proportion of a population affected by a condition and incorrectly tested negative.",
-                                      0.00570937390369739, 0.0107752268888461, "P(Condition = positive <unicode> Test = negative)",
-                                      1.00025933809547, 0.00317112080340567, 24244.0753539589, "False negative",
-                                      0.0180131333638601, 0.20751578223418, "Proportion of those who tested positive and are affected by the condition.",
-                                      0.174071092651079, 0.20723787687338, "P(Condition = positive | Test = positive)",
-                                      1.0000946073055, 0.0175288086834811, 24078.8923454883, "Positive predictive value",
-                                      0.242715760455815, 0.976501292947063, "Proportion of those who tested negative and are not affected by the condition.",
-                                      0.961840387553215, 0.977095872169707, "P(Condition = negative | Test = negative)",
-                                      1.00023968881048, 0.00669739053595994, 24294.7346937001, "Negative predictive value",
-                                      0.987803780124914, 0.79248421776582, "Proportion of false positives in the pool of those that test positive.",
-                                      0.757284239544185, 0.79276212312662, "P(Condition = negative | Test = positive)",
-                                      1.0000946073055, 0.0175288086834811, 24078.8923454883, "False discovery rate",
-                                      0.825928907348921, 0.0234987070529374, "Proportion of false negatives in the pool of those that test negative.",
-                                      0.0121962198750858, 0.0229041278302931, "P(Condition = positive | Test = negative)",
-                                      1.00023947053951, 0.00669739053595994, 24294.7346937001, "False omission rate",
-                                      0.0381596124467849, 0.476987019601344, "Complement proportion to specificity.",
-                                      0.444192576487119, 0.476889424576914, "P(Test = positive | Condition = negative)",
-                                      1.00000335321342, 0.0168158401738967, 24356.322155301, "False positive rate",
-                                      0.510052017259065, 0.0915408080554712, "Complement proportion to sensitivity.",
-                                      0.0485681559263413, 0.0894801553289608, "P(Test = negative | Condition = positive)",
-                                      1.00025402560669, 0.0250219064832006, 24127.3198641937, "False negative rate",
-                                      0.145742165771736, 0.569601786921947, "Proportion of the population that is true positive or true negative.",
-                                      0.538540981007685, 0.569727612235762, "P(Condition = positive <unicode> Test = positive <unicode> Condition = negative <unicode> Test = negative)",
-                                      1.00002519732869, 0.0155968864621797, 24170.1867967932, "Accuracy",
-                                      0.599832112751126))
+  table <- results[["results"]][["tables"]][["collection"]][["tables_statistics"]]
+  jaspTools::expect_snapshot_table(table, "statistics")
 })
 
 # Errors ----

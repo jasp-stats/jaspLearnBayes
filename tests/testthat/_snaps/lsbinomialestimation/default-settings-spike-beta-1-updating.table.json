@@ -1,0 +1,534 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Models Beta": "beta(1, 1)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 0
+    },
+    {
+      "Models Beta": "beta(1, 2)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 1
+    },
+    {
+      "Models Beta": "beta(2, 2)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 2
+    },
+    {
+      "Models Beta": "beta(3, 2)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 3
+    },
+    {
+      "Models Beta": "beta(3, 3)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 4
+    },
+    {
+      "Models Beta": "beta(3, 4)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 5
+    },
+    {
+      "Models Beta": "beta(3, 5)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 6
+    },
+    {
+      "Models Beta": "beta(4, 5)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 7
+    },
+    {
+      "Models Beta": "beta(5, 5)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 8
+    },
+    {
+      "Models Beta": "beta(6, 5)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 9
+    },
+    {
+      "Models Beta": "beta(7, 5)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 10
+    },
+    {
+      "Models Beta": "beta(8, 5)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 11
+    },
+    {
+      "Models Beta": "beta(8, 6)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 12
+    },
+    {
+      "Models Beta": "beta(9, 6)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 13
+    },
+    {
+      "Models Beta": "beta(10, 6)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 14
+    },
+    {
+      "Models Beta": "beta(11, 6)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 15
+    },
+    {
+      "Models Beta": "beta(12, 6)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 16
+    },
+    {
+      "Models Beta": "beta(12, 7)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 17
+    },
+    {
+      "Models Beta": "beta(13, 7)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 18
+    },
+    {
+      "Models Beta": "beta(14, 7)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 19
+    },
+    {
+      "Models Beta": "beta(15, 7)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 20
+    },
+    {
+      "Models Beta": "beta(16, 7)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 21
+    },
+    {
+      "Models Beta": "beta(16, 8)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 22
+    },
+    {
+      "Models Beta": "beta(17, 8)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 23
+    },
+    {
+      "Models Beta": "beta(18, 8)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 24
+    },
+    {
+      "Models Beta": "beta(19, 8)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 25
+    },
+    {
+      "Models Beta": "beta(20, 8)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 26
+    },
+    {
+      "Models Beta": "beta(21, 8)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 27
+    },
+    {
+      "Models Beta": "beta(21, 9)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 28
+    },
+    {
+      "Models Beta": "beta(21, 10)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 29
+    },
+    {
+      "Models Beta": "beta(22, 10)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 30
+    },
+    {
+      "Models Beta": "beta(23, 10)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 31
+    },
+    {
+      "Models Beta": "beta(24, 10)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 32
+    },
+    {
+      "Models Beta": "beta(24, 11)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 33
+    },
+    {
+      "Models Beta": "beta(25, 11)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 34
+    },
+    {
+      "Models Beta": "beta(26, 11)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 35
+    },
+    {
+      "Models Beta": "beta(26, 12)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 36
+    },
+    {
+      "Models Beta": "beta(26, 13)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 37
+    },
+    {
+      "Models Beta": "beta(26, 14)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 38
+    },
+    {
+      "Models Beta": "beta(26, 15)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 39
+    },
+    {
+      "Models Beta": "beta(27, 15)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 40
+    },
+    {
+      "Models Beta": "beta(28, 15)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 41
+    },
+    {
+      "Models Beta": "beta(28, 16)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 42
+    },
+    {
+      "Models Beta": "beta(29, 16)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 43
+    },
+    {
+      "Models Beta": "beta(30, 16)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 44
+    },
+    {
+      "Models Beta": "beta(30, 17)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 45
+    },
+    {
+      "Models Beta": "beta(31, 17)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 46
+    },
+    {
+      "Models Beta": "beta(31, 18)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 47
+    },
+    {
+      "Models Beta": "beta(31, 19)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 48
+    },
+    {
+      "Models Beta": "beta(31, 20)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 49
+    },
+    {
+      "Models Beta": "beta(32, 20)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 50
+    },
+    {
+      "Models Beta": "beta(32, 21)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 51
+    },
+    {
+      "Models Beta": "beta(32, 22)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 52
+    },
+    {
+      "Models Beta": "beta(33, 22)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 53
+    },
+    {
+      "Models Beta": "beta(33, 23)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 54
+    },
+    {
+      "Models Beta": "beta(34, 23)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 55
+    },
+    {
+      "Models Beta": "beta(34, 24)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 56
+    },
+    {
+      "Models Beta": "beta(35, 24)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 57
+    },
+    {
+      "Models Beta": "beta(36, 24)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 58
+    },
+    {
+      "Models Beta": "beta(37, 24)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 59
+    },
+    {
+      "Models Beta": "beta(38, 24)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 60
+    },
+    {
+      "Models Beta": "beta(39, 24)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 61
+    },
+    {
+      "Models Beta": "beta(40, 24)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 62
+    },
+    {
+      "Models Beta": "beta(40, 25)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 63
+    },
+    {
+      "Models Beta": "beta(40, 26)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 64
+    },
+    {
+      "Models Beta": "beta(40, 27)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 65
+    },
+    {
+      "Models Beta": "beta(40, 28)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 66
+    },
+    {
+      "Models Beta": "beta(40, 29)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 67
+    },
+    {
+      "Models Beta": "beta(41, 29)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 68
+    },
+    {
+      "Models Beta": "beta(42, 29)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 69
+    },
+    {
+      "Models Beta": "beta(43, 29)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 70
+    },
+    {
+      "Models Beta": "beta(43, 30)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 71
+    },
+    {
+      "Models Beta": "beta(44, 30)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 72
+    },
+    {
+      "Models Beta": "beta(44, 31)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 73
+    },
+    {
+      "Models Beta": "beta(45, 31)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 74
+    },
+    {
+      "Models Beta": "beta(46, 31)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 75
+    },
+    {
+      "Models Beta": "beta(47, 31)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 76
+    },
+    {
+      "Models Beta": "beta(47, 32)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 77
+    },
+    {
+      "Models Beta": "beta(48, 32)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 78
+    },
+    {
+      "Models Beta": "beta(49, 32)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 79
+    },
+    {
+      "Models Beta": "beta(50, 32)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 80
+    },
+    {
+      "Models Beta": "beta(51, 32)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 81
+    },
+    {
+      "Models Beta": "beta(52, 32)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 82
+    },
+    {
+      "Models Beta": "beta(53, 32)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 83
+    },
+    {
+      "Models Beta": "beta(53, 33)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 84
+    },
+    {
+      "Models Beta": "beta(53, 34)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 85
+    },
+    {
+      "Models Beta": "beta(53, 35)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 86
+    },
+    {
+      "Models Beta": "beta(54, 35)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 87
+    },
+    {
+      "Models Beta": "beta(54, 36)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 88
+    },
+    {
+      "Models Beta": "beta(54, 37)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 89
+    },
+    {
+      "Models Beta": "beta(55, 37)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 90
+    },
+    {
+      "Models Beta": "beta(56, 37)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 91
+    },
+    {
+      "Models Beta": "beta(56, 38)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 92
+    },
+    {
+      "Models Beta": "beta(56, 39)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 93
+    },
+    {
+      "Models Beta": "beta(56, 40)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 94
+    },
+    {
+      "Models Beta": "beta(56, 41)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 95
+    },
+    {
+      "Models Beta": "beta(57, 41)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 96
+    },
+    {
+      "Models Beta": "beta(57, 42)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 97
+    },
+    {
+      "Models Beta": "beta(58, 42)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 98
+    },
+    {
+      "Models Beta": "beta(58, 43)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 99
+    },
+    {
+      "Models Beta": "beta(59, 43)",
+      "Models Spike": "spike at 0.5",
+      "iteration": 100
+    }
+  ],
+  "footnotes": [],
+  "name": "containerIterativeUpdating_estimatesSequentialTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "iteration",
+        "title": "Observation",
+        "type": "integer"
+      },
+      {
+        "name": "Models Spike",
+        "title": "Models Spike",
+        "type": "string"
+      },
+      {
+        "name": "Models Beta",
+        "title": "Models Beta",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": ""
+}

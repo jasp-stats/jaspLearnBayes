@@ -1,0 +1,65 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "MLE": 3.3333333333333335,
+      "Mass": 0.20107604228550768,
+      "Median": 3.3342632078545753,
+      "NumCrosses": 48,
+      "NumObservations": 100,
+      "lowerCI": 2.7700700436018946,
+      "upperCI": 4.175851625203416
+    }
+  ],
+  "footnotes": [],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "NumObservations",
+        "title": "Tosses",
+        "type": "integer"
+      },
+      {
+        "name": "NumCrosses",
+        "title": "Crosses",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "MLE",
+        "title": "MLE for π",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mass",
+        "title": "Interval Mass",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Median",
+        "title": "Median for π",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Summary Table"
+}

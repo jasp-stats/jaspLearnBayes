@@ -1,0 +1,56 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "Models Spike",
+      "posterior": "spike at 0.5",
+      "posteriorEst": 0.5,
+      "prior": "spike at 0.5",
+      "priorEst": 0.5
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "These results are based on 58 successes and 42 failures."
+    }
+  ],
+  "name": "estimatesContainer_estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "prior",
+        "title": "Prior (θ)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorEst",
+        "title": "Prior Median",
+        "type": "number"
+      },
+      {
+        "name": "posterior",
+        "title": "Posterior (θ)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posteriorEst",
+        "title": "Posterior Median",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Estimation Summary"
+}

@@ -36,8 +36,6 @@ test_that("Prior and Posterior for Proportion of Crosses plot matches", {
 })
 
 test_that("Summary Table results match", {
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(16, 0, 16.4381357547624, 10, 100, 9.66364618026701, 32.3161343887626
-                                 ))
+  table <- results[["results"]][["summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "summary")
 })

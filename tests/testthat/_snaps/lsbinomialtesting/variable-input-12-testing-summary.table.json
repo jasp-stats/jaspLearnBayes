@@ -1,0 +1,86 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 0.09823617981253172,
+      "hypothesis": "Hypothesis 1",
+      "logLik": -5.37126513656346,
+      "posterior": 0.02397035590492137,
+      "prior": 0.2
+    },
+    {
+      "bf": 0.09823617981253172,
+      "hypothesis": "Hypothesis 2",
+      "logLik": -5.37126513656346,
+      "posterior": 0.02397035590492137,
+      "prior": 0.2
+    },
+    {
+      "bf": 0.08070533733430481,
+      "hypothesis": "Hypothesis 3",
+      "logLik": -5.563548172042942,
+      "posterior": 0.01977730089843367,
+      "prior": 0.2
+    },
+    {
+      "bf": 7.316025821862708,
+      "hypothesis": "Hypothesis 4",
+      "logLik": -2.076480429147387,
+      "posterior": 0.6465190109170705,
+      "prior": 0.2
+    },
+    {
+      "bf": 1.6003817608007376,
+      "hypothesis": "Hypothesis 5",
+      "logLik": -2.8929203195524886,
+      "posterior": 0.2857629763746528,
+      "prior": 0.2
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "These results are based on 20 success(es) and 20 failure(s)"
+    }
+  ],
+  "name": "testsContainer_testsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prior",
+        "title": "P(H)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "logLik",
+        "title": "log(likelihood)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posterior",
+        "title": "P(H|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Testing Summary"
+}
