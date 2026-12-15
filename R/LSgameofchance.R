@@ -24,6 +24,9 @@ LSgameofchanceInternal <- function(jaspResults, dataset, options, state = NULL){
   pointsToWin <- options[["pointsToWin"]]
   numberOfSimulatedGames     <- options[["numberOfSimulatedGames"]]
 
+  if(all(probWin == 0))
+    .quitAnalysis(gettext("Warning: The probabilities of winning a point must not all be zero! Adjust the inputs!"))
+
   # normalizing the probability of wining:
   probWin   <- probWin / sum(probWin) # normalit
 
