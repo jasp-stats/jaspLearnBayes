@@ -21,6 +21,7 @@
 * Fixed Binomial Testing and Binomial Estimation stopping with an error when the credible interval of a prior or posterior plot contains no point of the plotted density line, as with very narrow distributions ([INTERNAL-jasp#1293](https://github.com/jasp-stats/INTERNAL-jasp/issues/1293)).
 * Fixed the HPD intervals of beta priors and posteriors in Binomial Testing and Binomial Estimation being found on a grid with .001 spacing, which shifted their ends by up to about .001 and made the intervals of very narrow distributions too wide or shrink to one point; they are now computed from the quantile function of the (truncated) beta distribution, with the grid kept for extreme cases such as shape parameters above 1e15.
 * Binary classification: the credible interval of the "Rareness" in the confusion matrix is now the complement of the prevalence interval with swapped bounds (the lower bound was larger than the upper bound).
+* Fixed Game of Chance stopping with an unclear error when all win probabilities are zero ([jasp-stats/INTERNAL-jasp#2607](https://github.com/jasp-stats/INTERNAL-jasp/issues/2607)).
 
 ---
 
