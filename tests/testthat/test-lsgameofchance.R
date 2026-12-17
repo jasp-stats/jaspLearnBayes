@@ -1,8 +1,15 @@
 context("Learn Bayes - Game of Chance")
 
+playerTable <- function(...) {
+  players <- list(...)
+  Map(function(index, values) {
+    list(levels = c("p(win 1 point)", "Points gained"), name = paste("", index), values = values)
+  }, seq_along(players), players)
+}
+
 ## two players
 options <- jaspTools::analysisOptions("LSgameofchance")
-options$players <- list(list("values" = c(1,1)), list("values" = c(2,3)))
+options$players <- playerTable(c(1, 1), c(2, 3))
 options$pointsToWin <- 4
 options$numberOfSimulatedGames <- 500
 options$ci <- TRUE
@@ -19,16 +26,14 @@ test_that("Game of Chance two-player plot matches", {
 })
 
 test_that("Game of Chance summaryTable two-player results match", {
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.037037037037037, 0.333333333333333, 0.032, "A", 1, 0.962962962962963,
-                                      0.666666666666667, 0.968, "B", 3))  
+  table <- results[["results"]][["summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "game-of-chance-summary-table-two-player")
   })
 
 ## three players
 options <- jaspTools::analysisOptions("LSgameofchance")
 options$pointsToWin <- 4
-options$players <- list(list(values =  c(1,1)), list(values = c(1, 2)), list(values = c(2, 3)))
+options$players <- playerTable(c(1, 1), c(1, 2), c(2, 3))
 
 set.seed(1)
 dataset <- NULL
@@ -41,10 +46,8 @@ test_that("Probability of Player 1 Winning plot matches", {
 })
 
 test_that("Summary Table results match", {
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.02734375, 0.25, 0.024, "A", 1, 0.10546875, 0.25, 0.118, "B",
-                                      2, 0.8671875, 0.5, 0.858, "C", 3))
+  table <- results[["results"]][["summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "summary")
 })
 
 

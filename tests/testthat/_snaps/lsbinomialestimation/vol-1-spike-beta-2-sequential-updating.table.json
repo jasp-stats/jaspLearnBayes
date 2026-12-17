@@ -1,0 +1,752 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Models Beta_CI": "[0.094, 0.906]",
+      "Models Beta_center": 0.5,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 0
+    },
+    {
+      "Models Beta_CI": "[0.044, 0.772]",
+      "Models Beta_center": 0.3857275681323895,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 1
+    },
+    {
+      "Models Beta_CI": "[0.147, 0.853]",
+      "Models Beta_center": 0.5,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 2
+    },
+    {
+      "Models Beta_CI": "[0.239, 0.895]",
+      "Models Beta_center": 0.5785928093092869,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 3
+    },
+    {
+      "Models Beta_CI": "[0.184, 0.816]",
+      "Models Beta_center": 0.5000000000000001,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 4
+    },
+    {
+      "Models Beta_CI": "[0.149, 0.746]",
+      "Models Beta_center": 0.4401552046347657,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 5
+    },
+    {
+      "Models Beta_CI": "[0.124, 0.685]",
+      "Models Beta_center": 0.3930848328106295,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 6
+    },
+    {
+      "Models Beta_CI": "[0.182, 0.732]",
+      "Models Beta_center": 0.45169415622366305,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 7
+    },
+    {
+      "Models Beta_CI": "[0.234, 0.766]",
+      "Models Beta_center": 0.49999999999999994,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 8
+    },
+    {
+      "Models Beta_CI": "[0.281, 0.793]",
+      "Models Beta_center": 0.5404928142195595,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 9
+    },
+    {
+      "Models Beta_CI": "[0.323, 0.814]",
+      "Models Beta_center": 0.5749233386504187,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 10
+    },
+    {
+      "Models Beta_CI": "[0.361, 0.832]",
+      "Models Beta_center": 0.6045567443921193,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 11
+    },
+    {
+      "Models Beta_CI": "[0.328, 0.792]",
+      "Models Beta_center": 0.5651672139224962,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 12
+    },
+    {
+      "Models Beta_CI": "[0.362, 0.809]",
+      "Models Beta_center": 0.5917734986750989,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 13
+    },
+    {
+      "Models Beta_CI": "[0.392, 0.823]",
+      "Models Beta_center": 0.6153127659402399,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 14
+    },
+    {
+      "Models Beta_CI": "[0.420, 0.836]",
+      "Models Beta_center": 0.6362861816443561,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 15
+    },
+    {
+      "Models Beta_CI": "[0.446, 0.846]",
+      "Models Beta_center": 0.6550914308551199,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 16
+    },
+    {
+      "Models Beta_CI": "[0.416, 0.816]",
+      "Models Beta_center": 0.6228947948212952,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 17
+    },
+    {
+      "Models Beta_CI": "[0.439, 0.827]",
+      "Models Beta_center": 0.6405657333537527,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 18
+    },
+    {
+      "Models Beta_CI": "[0.461, 0.836]",
+      "Models Beta_center": 0.6566550043448892,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 19
+    },
+    {
+      "Models Beta_CI": "[0.481, 0.845]",
+      "Models Beta_center": 0.6713658165857576,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 20
+    },
+    {
+      "Models Beta_CI": "[0.500, 0.852]",
+      "Models Beta_center": 0.6848680084786136,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 21
+    },
+    {
+      "Models Beta_CI": "[0.474, 0.828]",
+      "Models Beta_center": 0.65784657834052,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 22
+    },
+    {
+      "Models Beta_CI": "[0.491, 0.835]",
+      "Models Beta_center": 0.6708369998096172,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 23
+    },
+    {
+      "Models Beta_CI": "[0.508, 0.843]",
+      "Models Beta_center": 0.6828772050365445,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 24
+    },
+    {
+      "Models Beta_CI": "[0.523, 0.849]",
+      "Models Beta_center": 0.6940677599108103,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 25
+    },
+    {
+      "Models Beta_CI": "[0.538, 0.855]",
+      "Models Beta_center": 0.7044955252099414,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 26
+    },
+    {
+      "Models Beta_CI": "[0.551, 0.861]",
+      "Models Beta_center": 0.7142359138307975,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 27
+    },
+    {
+      "Models Beta_CI": "[0.528, 0.840]",
+      "Models Beta_center": 0.6914492982486337,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 28
+    },
+    {
+      "Models Beta_CI": "[0.507, 0.820]",
+      "Models Beta_center": 0.6700707299207718,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 29
+    },
+    {
+      "Models Beta_CI": "[0.520, 0.827]",
+      "Models Beta_center": 0.6799673163846459,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 30
+    },
+    {
+      "Models Beta_CI": "[0.533, 0.833]",
+      "Models Beta_center": 0.6892875162329477,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 31
+    },
+    {
+      "Models Beta_CI": "[0.545, 0.838]",
+      "Models Beta_center": 0.6980802542637287,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 32
+    },
+    {
+      "Models Beta_CI": "[0.526, 0.820]",
+      "Models Beta_center": 0.6788717888695828,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 33
+    },
+    {
+      "Models Beta_CI": "[0.537, 0.826]",
+      "Models Beta_center": 0.6874725479002215,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 34
+    },
+    {
+      "Models Beta_CI": "[0.548, 0.831]",
+      "Models Beta_center": 0.695624641542151,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 35
+    },
+    {
+      "Models Beta_CI": "[0.531, 0.815]",
+      "Models Beta_center": 0.6779429680822476,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 36
+    },
+    {
+      "Models Beta_CI": "[0.514, 0.799]",
+      "Models Beta_center": 0.6611375604580768,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 37
+    },
+    {
+      "Models Beta_CI": "[0.499, 0.783]",
+      "Models Beta_center": 0.6451449183656804,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 38
+    },
+    {
+      "Models Beta_CI": "[0.484, 0.768]",
+      "Models Beta_center": 0.6299075170215803,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 39
+    },
+    {
+      "Models Beta_CI": "[0.495, 0.774]",
+      "Models Beta_center": 0.6384474363031809,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 40
+    },
+    {
+      "Models Beta_CI": "[0.505, 0.780]",
+      "Models Beta_center": 0.6466021447021277,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 41
+    },
+    {
+      "Models Beta_CI": "[0.492, 0.766]",
+      "Models Beta_center": 0.6323407037202605,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 42
+    },
+    {
+      "Models Beta_CI": "[0.502, 0.772]",
+      "Models Beta_center": 0.6402752481791921,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 43
+    },
+    {
+      "Models Beta_CI": "[0.511, 0.777]",
+      "Models Beta_center": 0.6478745671285954,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 44
+    },
+    {
+      "Models Beta_CI": "[0.498, 0.764]",
+      "Models Beta_center": 0.6344717966901318,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 45
+    },
+    {
+      "Models Beta_CI": "[0.508, 0.769]",
+      "Models Beta_center": 0.6418807016568748,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 46
+    },
+    {
+      "Models Beta_CI": "[0.495, 0.757]",
+      "Models Beta_center": 0.6291294194694125,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 47
+    },
+    {
+      "Models Beta_CI": "[0.484, 0.744]",
+      "Models Beta_center": 0.6168748130860741,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 48
+    },
+    {
+      "Models Beta_CI": "[0.473, 0.732]",
+      "Models Beta_center": 0.6050884282784347,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 49
+    },
+    {
+      "Models Beta_CI": "[0.482, 0.738]",
+      "Models Beta_center": 0.6124926242096576,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 50
+    },
+    {
+      "Models Beta_CI": "[0.471, 0.727]",
+      "Models Beta_center": 0.6012206568862224,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 51
+    },
+    {
+      "Models Beta_CI": "[0.461, 0.716]",
+      "Models Beta_center": 0.5903560337256918,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 52
+    },
+    {
+      "Models Beta_CI": "[0.470, 0.721]",
+      "Models Beta_center": 0.5976274657259562,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 53
+    },
+    {
+      "Models Beta_CI": "[0.460, 0.711]",
+      "Models Beta_center": 0.5872044473490394,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 54
+    },
+    {
+      "Models Beta_CI": "[0.469, 0.716]",
+      "Models Beta_center": 0.5942806197498733,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 55
+    },
+    {
+      "Models Beta_CI": "[0.459, 0.706]",
+      "Models Beta_center": 0.5842652908192068,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 56
+    },
+    {
+      "Models Beta_CI": "[0.467, 0.711]",
+      "Models Beta_center": 0.591155626527085,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 57
+    },
+    {
+      "Models Beta_CI": "[0.475, 0.717]",
+      "Models Beta_center": 0.5978212937397932,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 58
+    },
+    {
+      "Models Beta_CI": "[0.483, 0.722]",
+      "Models Beta_center": 0.6042731041077188,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 59
+    },
+    {
+      "Models Beta_CI": "[0.490, 0.727]",
+      "Models Beta_center": 0.6105211865668938,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 60
+    },
+    {
+      "Models Beta_CI": "[0.498, 0.731]",
+      "Models Beta_center": 0.6165750403843329,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 61
+    },
+    {
+      "Models Beta_CI": "[0.505, 0.736]",
+      "Models Beta_center": 0.6224435833340457,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 62
+    },
+    {
+      "Models Beta_CI": "[0.496, 0.726]",
+      "Models Beta_center": 0.6130605334439886,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 63
+    },
+    {
+      "Models Beta_CI": "[0.487, 0.717]",
+      "Models Beta_center": 0.6039561504744305,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 64
+    },
+    {
+      "Models Beta_CI": "[0.479, 0.708]",
+      "Models Beta_center": 0.595118204160828,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 65
+    },
+    {
+      "Models Beta_CI": "[0.471, 0.699]",
+      "Models Beta_center": 0.5865351693058782,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 66
+    },
+    {
+      "Models Beta_CI": "[0.463, 0.691]",
+      "Models Beta_center": 0.5781961757425046,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 67
+    },
+    {
+      "Models Beta_CI": "[0.470, 0.695]",
+      "Models Beta_center": 0.584109131212598,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 68
+    },
+    {
+      "Models Beta_CI": "[0.477, 0.700]",
+      "Models Beta_center": 0.5898586035182888,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 69
+    },
+    {
+      "Models Beta_CI": "[0.483, 0.705]",
+      "Models Beta_center": 0.5954512800242702,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 70
+    },
+    {
+      "Models Beta_CI": "[0.476, 0.696]",
+      "Models Beta_center": 0.5874410505088297,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 71
+    },
+    {
+      "Models Beta_CI": "[0.482, 0.701]",
+      "Models Beta_center": 0.5929173471897052,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 72
+    },
+    {
+      "Models Beta_CI": "[0.475, 0.693]",
+      "Models Beta_center": 0.5851501684030833,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 73
+    },
+    {
+      "Models Beta_CI": "[0.481, 0.697]",
+      "Models Beta_center": 0.5905144664877816,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 74
+    },
+    {
+      "Models Beta_CI": "[0.487, 0.701]",
+      "Models Beta_center": 0.5957418098708727,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 75
+    },
+    {
+      "Models Beta_CI": "[0.493, 0.706]",
+      "Models Beta_center": 0.600837377135875,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 76
+    },
+    {
+      "Models Beta_CI": "[0.486, 0.698]",
+      "Models Beta_center": 0.5933583385128645,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 77
+    },
+    {
+      "Models Beta_CI": "[0.492, 0.702]",
+      "Models Beta_center": 0.5983579148117683,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 78
+    },
+    {
+      "Models Beta_CI": "[0.497, 0.706]",
+      "Models Beta_center": 0.6032360487123871,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 79
+    },
+    {
+      "Models Beta_CI": "[0.503, 0.710]",
+      "Models Beta_center": 0.6079971118621963,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 80
+    },
+    {
+      "Models Beta_CI": "[0.508, 0.714]",
+      "Models Beta_center": 0.6126452685786866,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 81
+    },
+    {
+      "Models Beta_CI": "[0.514, 0.717]",
+      "Models Beta_center": 0.617184487995694,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 82
+    },
+    {
+      "Models Beta_CI": "[0.519, 0.721]",
+      "Models Beta_center": 0.6216185553657863,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 83
+    },
+    {
+      "Models Beta_CI": "[0.512, 0.714]",
+      "Models Beta_center": 0.6145010136809197,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 84
+    },
+    {
+      "Models Beta_CI": "[0.505, 0.707]",
+      "Models Beta_center": 0.6075446112263658,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 85
+    },
+    {
+      "Models Beta_CI": "[0.499, 0.700]",
+      "Models Beta_center": 0.6007439376316155,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 86
+    },
+    {
+      "Models Beta_CI": "[0.504, 0.703]",
+      "Models Beta_center": 0.6051636638667169,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 87
+    },
+    {
+      "Models Beta_CI": "[0.498, 0.697]",
+      "Models Beta_center": 0.5985379683736891,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 88
+    },
+    {
+      "Models Beta_CI": "[0.492, 0.690]",
+      "Models Beta_center": 0.5920557803204333,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 89
+    },
+    {
+      "Models Beta_CI": "[0.497, 0.694]",
+      "Models Beta_center": 0.5964265339845504,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 90
+    },
+    {
+      "Models Beta_CI": "[0.502, 0.697]",
+      "Models Beta_center": 0.6007046242910005,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 91
+    },
+    {
+      "Models Beta_CI": "[0.496, 0.691]",
+      "Models Beta_center": 0.594403685290299,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 92
+    },
+    {
+      "Models Beta_CI": "[0.490, 0.684]",
+      "Models Beta_center": 0.5882335539132917,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 93
+    },
+    {
+      "Models Beta_CI": "[0.484, 0.678]",
+      "Models Beta_center": 0.582190198964589,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 94
+    },
+    {
+      "Models Beta_CI": "[0.479, 0.672]",
+      "Models Beta_center": 0.576269753178822,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 95
+    },
+    {
+      "Models Beta_CI": "[0.484, 0.676]",
+      "Models Beta_center": 0.5805354260248851,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 96
+    },
+    {
+      "Models Beta_CI": "[0.478, 0.670]",
+      "Models Beta_center": 0.5747494824679591,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 97
+    },
+    {
+      "Models Beta_CI": "[0.483, 0.673]",
+      "Models Beta_center": 0.5789459693196753,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 98
+    },
+    {
+      "Models Beta_CI": "[0.478, 0.667]",
+      "Models Beta_center": 0.5732886327115576,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 99
+    },
+    {
+      "Models Beta_CI": "[0.482, 0.671]",
+      "Models Beta_center": 0.5774180365859661,
+      "Models Point_CI": "[0.300, 0.300]",
+      "Models Point_center": 0.3,
+      "iteration": 100
+    }
+  ],
+  "footnotes": [],
+  "name": "containerIterativeOverlying_tableIterative",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "iteration",
+        "title": "Observation",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Models Beta_center",
+        "overTitle": "Models Beta",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "name": "Models Beta_CI",
+        "overTitle": "Models Beta",
+        "title": "95% HPD",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Models Point_center",
+        "overTitle": "Models Point",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "name": "Models Point_CI",
+        "overTitle": "Models Point",
+        "title": "95% HPD",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": ""
+}

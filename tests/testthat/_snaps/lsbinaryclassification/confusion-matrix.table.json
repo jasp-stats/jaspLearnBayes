@@ -1,0 +1,123 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "add1": "Sensitivity",
+      "add1_value": 0.8,
+      "add2": "False negative rate",
+      "add2_value": 0.19999999999999996,
+      "head": "Positive condition",
+      "neg": "False negative",
+      "neg_value": 0.019999999999999997,
+      "pos": "True positive",
+      "pos_value": 0.08000000000000002,
+      "tot": "Prevalence",
+      "tot_value": 0.1
+    },
+    {
+      "add1": "False positive rate",
+      "add1_value": 0.19999999999999996,
+      "add2": "Specificity",
+      "add2_value": 0.8,
+      "head": "Negative condition",
+      "neg": "True negative",
+      "neg_value": 0.7200000000000001,
+      "pos": "False positive",
+      "pos_value": 0.17999999999999997,
+      "tot": "Rareness",
+      "tot_value": 0.9
+    },
+    {
+      "add1": "Accuracy",
+      "add1_value": 0.8,
+      "add2": "",
+      "add2_value": "",
+      "head": "True/Total",
+      "neg": "Negative predictive value",
+      "neg_value": 0.9729729729729729,
+      "pos": "Positive predictive value",
+      "pos_value": 0.30769230769230776,
+      "tot": "",
+      "tot_value": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "tables_confusionMatrix",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "head",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "pos",
+        "overTitle": "Positive test",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pos_value",
+        "overTitle": "Positive test",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "name": "neg",
+        "overTitle": "Negative test",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "neg_value",
+        "overTitle": "Negative test",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "name": "add1",
+        "overTitle": "Positive/Total",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add1_value",
+        "overTitle": "Positive/Total",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "name": "add2",
+        "overTitle": "Negative/Total",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add2_value",
+        "overTitle": "Negative/Total",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "name": "tot",
+        "overTitle": "Total",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tot_value",
+        "overTitle": "Total",
+        "title": "Estimate",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Confusion Matrix"
+}

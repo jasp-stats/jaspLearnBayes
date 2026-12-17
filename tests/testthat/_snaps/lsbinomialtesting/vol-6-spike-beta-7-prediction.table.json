@@ -1,0 +1,70 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "marginal": 0.01838583833772168,
+      "successes": 0
+    },
+    {
+      "marginal": 0.07824869816544266,
+      "successes": 0.1
+    },
+    {
+      "marginal": 0.1624899286425614,
+      "successes": 0.2
+    },
+    {
+      "marginal": 0.2187055150508188,
+      "successes": 0.3
+    },
+    {
+      "marginal": 0.21365648967881146,
+      "successes": 0.4
+    },
+    {
+      "marginal": 0.1597351674141579,
+      "successes": 0.5
+    },
+    {
+      "marginal": 0.09262763545959476,
+      "successes": 0.6
+    },
+    {
+      "marginal": 0.0406987911504769,
+      "successes": 0.7
+    },
+    {
+      "marginal": 0.012720833822360382,
+      "successes": 0.8
+    },
+    {
+      "marginal": 0.0025005727786194466,
+      "successes": 0.9
+    },
+    {
+      "marginal": 0.00023052949943272864,
+      "successes": 1
+    }
+  ],
+  "footnotes": [],
+  "name": "containerPlotsPredictionPosterior_tablePredictions",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "successes",
+        "title": "Proportion of Successes",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "marginal",
+        "title": "P(Successes)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": ""
+}

@@ -1,0 +1,65 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 0.22178657769189022,
+      "hypothesis": "Hypothesis Spike",
+      "logLik": -5.616913585436001,
+      "posterior": 0.1815264480240675,
+      "prior": 0.5
+    },
+    {
+      "bf": 4.508839129973025,
+      "hypothesis": "Hypothesis Beta",
+      "logLik": -4.110873864173314,
+      "posterior": 0.8184735519759321,
+      "prior": 0.5
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "These results are based on 20 success(es) and 40 failure(s)"
+    }
+  ],
+  "name": "testsContainer_testsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prior",
+        "title": "P(H)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "logLik",
+        "title": "log(likelihood)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posterior",
+        "title": "P(H|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Testing Summary"
+}

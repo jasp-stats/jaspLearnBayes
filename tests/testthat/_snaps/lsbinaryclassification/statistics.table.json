@@ -1,0 +1,251 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "estimate": 0.12086711605860574,
+      "interpretation": "Proportion of a population affected by the condition.",
+      "lowerCI": 0.10135187066831802,
+      "median": 0.12064354503661955,
+      "notation": "P(Condition = positive)",
+      "rhat": 1.0000681455478468,
+      "sd": 0.010278806758406705,
+      "ssEff": 24654.532678206204,
+      "statistic": "Prevalence",
+      "upperCI": 0.14172979593409044
+    },
+    {
+      "estimate": 0.9084591919445288,
+      "interpretation": "(True positive rate) Proportion of those who are affected by the condition and are correctly tested positive.",
+      "lowerCI": 0.8542578342282636,
+      "median": 0.9105198446710392,
+      "notation": "P(Test = positive | Condition = positive)",
+      "rhat": 1.0002540439025598,
+      "sd": 0.02502190648320064,
+      "ssEff": 24127.319864193712,
+      "statistic": "Sensitivity",
+      "upperCI": 0.9514318440736587
+    },
+    {
+      "estimate": 0.5230129803986564,
+      "interpretation": "(True negative rate) Proportion of those who are not affected by the condition and are correctly tested negative.",
+      "lowerCI": 0.48994798274093543,
+      "median": 0.523110575423086,
+      "notation": "P(Test = negative | Condition = negative)",
+      "rhat": 1.0000033532134167,
+      "sd": 0.016815840173896687,
+      "ssEff": 24356.322155300993,
+      "statistic": "Specificity",
+      "upperCI": 0.5558074235128807
+    },
+    {
+      "estimate": 0.1098037855344599,
+      "interpretation": "Proportion of a population affected by a condition and correctly tested positive.",
+      "lowerCI": 0.09123841524454354,
+      "median": 0.10956816057459094,
+      "notation": "P(Condition = positive ∧ Test = positive)",
+      "rhat": 1.0001227645855644,
+      "sd": 0.0098307255610643,
+      "ssEff": 24411.964212646562,
+      "statistic": "True positive",
+      "upperCI": 0.12969582042926006
+    },
+    {
+      "estimate": 0.41933488255390683,
+      "interpretation": "Proportion of a population not affected by a condition and incorrectly tested positive.",
+      "lowerCI": 0.38909994599882075,
+      "median": 0.41925894464318075,
+      "notation": "P(Condition = negative ∧ Test = positive)",
+      "rhat": 0.9999795418845926,
+      "sd": 0.015574973282161174,
+      "ssEff": 24330.78853986185,
+      "statistic": "False positive",
+      "upperCI": 0.450411060204435
+    },
+    {
+      "estimate": 0.45979800138748744,
+      "interpretation": "Proportion of a population not affected by a condition and correctly tested negative.",
+      "lowerCI": 0.4291579362143452,
+      "median": 0.45981786479217407,
+      "notation": "P(Condition = negative ∧ Test = negative)",
+      "rhat": 1.0000090627857603,
+      "sd": 0.01573485330820463,
+      "ssEff": 24449.07356160701,
+      "statistic": "True negative",
+      "upperCI": 0.49064299358137525
+    },
+    {
+      "estimate": 0.011063330524145848,
+      "interpretation": "Proportion of a population affected by a condition and incorrectly tested negative.",
+      "lowerCI": 0.0057093739036973915,
+      "median": 0.010775226888846138,
+      "notation": "P(Condition = positive ∧ Test = negative)",
+      "rhat": 1.0002593380954652,
+      "sd": 0.00317112080340567,
+      "ssEff": 24244.075353958895,
+      "statistic": "False negative",
+      "upperCI": 0.01801313336386006
+    },
+    {
+      "estimate": 0.20751578223418038,
+      "interpretation": "Proportion of those who tested positive and are affected by the condition.",
+      "lowerCI": 0.1740710926510794,
+      "median": 0.20723787687337963,
+      "notation": "P(Condition = positive | Test = positive)",
+      "rhat": 1.0000946073054968,
+      "sd": 0.017528808683481105,
+      "ssEff": 24078.892345488286,
+      "statistic": "Positive predictive value",
+      "upperCI": 0.24271576045581475
+    },
+    {
+      "estimate": 0.9765012929470626,
+      "interpretation": "Proportion of those who tested negative and are not affected by the condition.",
+      "lowerCI": 0.9618403875532151,
+      "median": 0.977095872169707,
+      "notation": "P(Condition = negative | Test = negative)",
+      "rhat": 1.000239688810476,
+      "sd": 0.006697390535959952,
+      "ssEff": 24294.73469370012,
+      "statistic": "Negative predictive value",
+      "upperCI": 0.9878037801249143
+    },
+    {
+      "estimate": 0.7924842177658196,
+      "interpretation": "Proportion of false positives in the pool of those that test positive.",
+      "lowerCI": 0.7572842395441852,
+      "median": 0.7927621231266204,
+      "notation": "P(Condition = negative | Test = positive)",
+      "rhat": 1.0000946073054968,
+      "sd": 0.017528808683481105,
+      "ssEff": 24078.892345488286,
+      "statistic": "False discovery rate",
+      "upperCI": 0.8259289073489207
+    },
+    {
+      "estimate": 0.023498707052937433,
+      "interpretation": "Proportion of false negatives in the pool of those that test negative.",
+      "lowerCI": 0.012196219875085764,
+      "median": 0.02290412783029311,
+      "notation": "P(Condition = positive | Test = negative)",
+      "rhat": 1.0002394705395081,
+      "sd": 0.006697390535959952,
+      "ssEff": 24294.734693700128,
+      "statistic": "False omission rate",
+      "upperCI": 0.038159612446784875
+    },
+    {
+      "estimate": 0.4769870196013436,
+      "interpretation": "Complement proportion to specificity.",
+      "lowerCI": 0.4441925764871193,
+      "median": 0.47688942457691397,
+      "notation": "P(Test = positive | Condition = negative)",
+      "rhat": 1.0000033532134167,
+      "sd": 0.016815840173896687,
+      "ssEff": 24356.322155300993,
+      "statistic": "False positive rate",
+      "upperCI": 0.5100520172590646
+    },
+    {
+      "estimate": 0.0915408080554712,
+      "interpretation": "Complement proportion to sensitivity.",
+      "lowerCI": 0.04856815592634134,
+      "median": 0.08948015532896075,
+      "notation": "P(Test = negative | Condition = positive)",
+      "rhat": 1.0002540256066879,
+      "sd": 0.02502190648320064,
+      "ssEff": 24127.319864193727,
+      "statistic": "False negative rate",
+      "upperCI": 0.1457421657717364
+    },
+    {
+      "estimate": 0.5696017869219473,
+      "interpretation": "Proportion of the population that is true positive or true negative.",
+      "lowerCI": 0.5385409810076845,
+      "median": 0.5697276122357618,
+      "notation": "P(Condition = positive ∧ Test = positive ∨ Condition = negative ∧ Test = negative)",
+      "rhat": 1.0000251973286887,
+      "sd": 0.015596886462179682,
+      "ssEff": 24170.186796793194,
+      "statistic": "Accuracy",
+      "upperCI": 0.5998321127511256
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Parameter estimates are based on 40000 MCMC samples."
+    }
+  ],
+  "name": "tables_statistics",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "statistic",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhat",
+        "overTitle": "Diagnostics",
+        "title": "Rhat",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ssEff",
+        "overTitle": "Diagnostics",
+        "title": "Eff. Sample Size",
+        "type": "number"
+      },
+      {
+        "name": "notation",
+        "title": "Notation",
+        "type": "string"
+      },
+      {
+        "name": "interpretation",
+        "title": "Interpretation",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Statistics"
+}

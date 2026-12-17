@@ -1,0 +1,68 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "JASP Team (2018). JASP (Version 0.9.2) [Computer software]."
+  ],
+  "data": [
+    {
+      "pA": 0.027343750000000014,
+      "pPoint": 0.25,
+      "pS": 0.024,
+      "players": "A",
+      "pointsGained": 1
+    },
+    {
+      "pA": 0.10546875,
+      "pPoint": 0.25,
+      "pS": 0.118,
+      "players": "B",
+      "pointsGained": 2
+    },
+    {
+      "pA": 0.8671875,
+      "pPoint": 0.5,
+      "pS": 0.858,
+      "players": "C",
+      "pointsGained": 3
+    }
+  ],
+  "footnotes": [],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "players",
+        "title": "Players",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pPoint",
+        "title": "p(win 1 point)",
+        "type": "number"
+      },
+      {
+        "name": "pointsGained",
+        "title": "Points Gained",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pA",
+        "overTitle": "p(win the game)",
+        "title": "Analytical",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pS",
+        "overTitle": "p(win the game)",
+        "title": "Simulated",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Summary Table"
+}

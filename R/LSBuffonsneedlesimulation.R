@@ -37,6 +37,18 @@ LSBuffonsneedlesimulationInternal <- function(jaspResults, dataset, options, sta
   }
 }
 
+.buffonsNeedlePosterior <- function(crosses, options) {
+  # Use the same beta posterior for the plotted densities, intervals and mass.
+  a <- options[["priorAlpha"]] + crosses
+  b <- options[["priorBeta"]] + options[["numberOfThrows"]] - crosses
+  tail <- (1 - options[["ciLevel"]]) / 2
+  proportion <- qbeta(c(tail, 0.5, 1 - tail), a, b)
+  # Pi decreases as the crossing probability increases.
+  ratio <- 2 * options[["lengthToDistanceProportion"]] / 100
+  mass <- pbeta(ratio / options[["min"]], a, b) - pbeta(ratio / options[["max"]], a, b)
+  list(proportion = proportion, pi = ratio / rev(proportion), mass = mass)
+}
+
 .buffonsNeedleSimulationSummaryTable <- function(jaspResults, options){
   if(!is.null(jaspResults[["summaryTable"]])) return()
   crosses <- jaspResults[["simulateResults"]][["object"]][["k"]]
@@ -60,14 +72,11 @@ LSBuffonsneedlesimulationInternal <- function(jaspResults, dataset, options, sta
                             overtitle = gettextf("%s%% Credible Interval", options[["ciLevel"]]*100))
 
   # fill in the table
-  CI95lower <- 2 * l / (qbeta((1-options[["ciLevel"]])/2, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE) * d)
-  med <- 2 * l / (qbeta(.5, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE) * d)
-  CI95upper <- 2 * l / (qbeta(1-(1-options[["ciLevel"]])/2, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE) * d)
-  mass <- pbeta(2*l/(options[["min"]]*d), crosses, options[["numberOfThrows"]] - crosses) - pbeta(2*l/(options[["max"]]*d), crosses, options[["numberOfThrows"]] - crosses)
+  posterior <- .buffonsNeedlePosterior(crosses, options)
   MLE <- 2*l/(crosses/options[["numberOfThrows"]]*d)
 
-  summaryTable$addRows(list(NumCrosses = crosses, NumObservations = options[["numberOfThrows"]], Mass = mass,
-                           lowerCI = CI95lower, Median = med, upperCI = CI95upper, MLE = MLE))
+  summaryTable$addRows(list(NumCrosses = crosses, NumObservations = options[["numberOfThrows"]], Mass = posterior$mass,
+                           lowerCI = posterior$pi[1], Median = posterior$pi[2], upperCI = posterior$pi[3], MLE = MLE))
   jaspResults[["summaryTable"]] <- summaryTable
 }
 
@@ -159,14 +168,9 @@ LSBuffonsneedlesimulationInternal <- function(jaspResults, dataset, options, sta
    }
 
    if (options[["priorPosteriorProportionCi"]]){
-       propCI95upper <- qbeta((1-options[["ciLevel"]])/2, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE)
-       propCI95upper <- round(propCI95upper, digit = 2)
-
-     propmed <- qbeta(.5, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE)
-     propmed <- round(propmed, digit = 2)
-
-     propCI95lower <- qbeta(1-(1-options[["ciLevel"]])/2, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE)
-     propCI95lower <- round(propCI95lower, digit = 2)
+     interval <- .buffonsNeedlePosterior(crosses, options)$proportion
+     propCI95lower <- round(interval[1], 2)
+     propCI95upper <- round(interval[3], 2)
 
      propDistPlot$plotObject <- propDistPlot$plotObject +
        ggplot2::annotate("text", x = 0.75, y = 1.6*max(propPost),
@@ -201,14 +205,9 @@ LSBuffonsneedlesimulationInternal <- function(jaspResults, dataset, options, sta
     piDistPlot$dependOn(optionsFromObject = jaspResults[["summaryTable"]],
                         options = c("priorPosteriorPi", "priorPosteriorPiLegend", "priorPosteriorPiCi", "min", "max", "highlight"))
 
-    CI95lower <- 2 * l / (qbeta((1-options[["ciLevel"]])/2, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE) * d)
-    CI95lower <- round(CI95lower, digit = 2)
-
-    med <- 2 * l / (qbeta(.5, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE) * d)
-    med <- round(med, digit = 2)
-
-    CI95upper <- 2 * l / (qbeta(1-(1-options[["ciLevel"]])/2, crosses, options[["numberOfThrows"]] - crosses, lower.tail = FALSE) * d)
-    CI95upper <- round(CI95upper, digit = 2)
+    interval <- .buffonsNeedlePosterior(crosses, options)$pi
+    CI95lower <- round(interval[1], 2)
+    CI95upper <- round(interval[3], 2)
 
     xlimLower <- min(2,CI95lower-0.5)
     xlimUpperer <- max(4,CI95upper+0.5)

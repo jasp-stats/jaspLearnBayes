@@ -1,0 +1,58 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": "NaN",
+      "hypothesis": "Hypothesis 1",
+      "logLik": -3.713572066704309,
+      "posterior": 1,
+      "prior": 1
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "These results are based on 20 success(es) and 20 failure(s)"
+    }
+  ],
+  "name": "testsContainer_testsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "prior",
+        "title": "P(H)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "logLik",
+        "title": "log(likelihood)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posterior",
+        "title": "P(H|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Testing Summary"
+}

@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "Models Beta",
+      "posterior": "beta(59, 43)",
+      "posteriorEst": 0.5789459693196753,
+      "predictive": "beta-binomial(1, 59, 43)",
+      "predictiveEst": 1,
+      "predictiveSD": 0.4938102062534521
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The prediction for 1 observation is based on 58 successes and 42 failures."
+    }
+  ],
+  "name": "containerPredictions_predictionsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "posterior",
+        "title": "Posterior (θ)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posteriorEst",
+        "title": "Posterior Median",
+        "type": "number"
+      },
+      {
+        "name": "predictive",
+        "title": "Prediction (Successes)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "predictiveEst",
+        "title": "Prediction Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "predictiveSD",
+        "title": "Prediction std. deviation",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": ""
+}

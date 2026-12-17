@@ -10,7 +10,7 @@ options$ciLevel                          <- 0.95
 options$min                              <- 3
 options$max                              <- 3.2
 options$highlight                        <- TRUE
-options$showNeedlePlot                   <- TRUE
+options$needlePlot                       <- TRUE
 options$priorPosteriorProportion         <- TRUE
 options$priorPosteriorPi                 <- TRUE
 options$needlePlotCrossingNeedlesColored <- TRUE
@@ -30,7 +30,6 @@ test_that("Needle Plot matches", {
 })
 
 test_that("Implied Prior and Posterior for pi plot matches", {
-  skip_on_os("windows")
   plotName <- results[["results"]][["piDistPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "implied-prior-and-posterior-for-pi")
@@ -43,8 +42,16 @@ test_that("Prior and Posterior for Proportion of Crosses plot matches", {
 })
 
 test_that("Summary Table results match", {
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(3.33333333333333, 0.201076042285508, 3.33426320785458, 48, 100,
-                                      2.77007004360189, 4.17585162520342))
+  table <- results[["results"]][["summaryTable"]]
+  jaspTools::expect_snapshot_table(table, "summary")
+})
+
+test_that("The implied interval and mass include the selected beta prior", {
+  # With 48 crosses in 100 tosses, a Beta(3, 7) prior gives Beta(51, 59).
+  options$priorAlpha <- 3
+  options$priorBeta <- 7
+  posterior <- jaspLearnBayes:::.buffonsNeedlePosterior(48, options)
+  expect_equal(pbeta(posterior$proportion, 51, 59), c(.025, .5, .975))
+  expect_equal(pbeta(1.6 / posterior$pi, 51, 59), c(.975, .5, .025))
+  expect_equal(posterior$mass, integrate(dbeta, 1.6 / 3.2, 1.6 / 3, 51, 59)$value)
 })

@@ -1,0 +1,331 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Hypothesis Beta": 1,
+      "Hypothesis Spike": 1,
+      "iteration": 1
+    },
+    {
+      "Hypothesis Beta": 1.4999999999999996,
+      "Hypothesis Spike": 1,
+      "iteration": 2
+    },
+    {
+      "Hypothesis Beta": 1.5000000000000004,
+      "Hypothesis Spike": 1,
+      "iteration": 3
+    },
+    {
+      "Hypothesis Beta": 1.875,
+      "Hypothesis Spike": 1,
+      "iteration": 4
+    },
+    {
+      "Hypothesis Beta": 1.8749999999999996,
+      "Hypothesis Spike": 1,
+      "iteration": 5
+    },
+    {
+      "Hypothesis Beta": 1.6406250000000007,
+      "Hypothesis Spike": 1,
+      "iteration": 6
+    },
+    {
+      "Hypothesis Beta": 2.187499999999999,
+      "Hypothesis Spike": 1,
+      "iteration": 7
+    },
+    {
+      "Hypothesis Beta": 1.9687499999999998,
+      "Hypothesis Spike": 1,
+      "iteration": 8
+    },
+    {
+      "Hypothesis Beta": 1.6406250000000013,
+      "Hypothesis Spike": 1,
+      "iteration": 9
+    },
+    {
+      "Hypothesis Beta": 2.255859375,
+      "Hypothesis Spike": 1,
+      "iteration": 10
+    },
+    {
+      "Hypothesis Beta": 1.9335937499999984,
+      "Hypothesis Spike": 1,
+      "iteration": 11
+    },
+    {
+      "Hypothesis Beta": 1.5710449218750004,
+      "Hypothesis Spike": 1,
+      "iteration": 12
+    },
+    {
+      "Hypothesis Beta": 2.1994628906249996,
+      "Hypothesis Spike": 1,
+      "iteration": 13
+    },
+    {
+      "Hypothesis Beta": 1.8328857421875,
+      "Hypothesis Spike": 1,
+      "iteration": 14
+    },
+    {
+      "Hypothesis Beta": 1.4663085937500027,
+      "Hypothesis Spike": 1,
+      "iteration": 15
+    },
+    {
+      "Hypothesis Beta": 2.077270507812499,
+      "Hypothesis Spike": 1,
+      "iteration": 16
+    },
+    {
+      "Hypothesis Beta": 1.6995849609374987,
+      "Hypothesis Spike": 1,
+      "iteration": 17
+    },
+    {
+      "Hypothesis Beta": 1.34550476074219,
+      "Hypothesis Spike": 1,
+      "iteration": 18
+    },
+    {
+      "Hypothesis Beta": 1.9221496582031272,
+      "Hypothesis Spike": 1,
+      "iteration": 19
+    },
+    {
+      "Hypothesis Beta": 1.552505493164063,
+      "Hypothesis Spike": 1,
+      "iteration": 20
+    },
+    {
+      "Hypothesis Beta": 1.2198257446289098,
+      "Hypothesis Spike": 1,
+      "iteration": 21
+    },
+    {
+      "Hypothesis Beta": 1.7534995079040507,
+      "Hypothesis Spike": 1,
+      "iteration": 22
+    },
+    {
+      "Hypothesis Beta": 1.4027996063232433,
+      "Hypothesis Spike": 1,
+      "iteration": 23
+    },
+    {
+      "Hypothesis Beta": 1.0959371924400356,
+      "Hypothesis Spike": 1,
+      "iteration": 24
+    },
+    {
+      "Hypothesis Beta": 1.5830203890800494,
+      "Hypothesis Spike": 1,
+      "iteration": 25
+    },
+    {
+      "Hypothesis Beta": 1.2571044266223887,
+      "Hypothesis Spike": 1,
+      "iteration": 26
+    },
+    {
+      "Hypothesis Beta": 0.9777478873729738,
+      "Hypothesis Spike": 1,
+      "iteration": 27
+    },
+    {
+      "Hypothesis Beta": 1.4177344366908062,
+      "Hypothesis Spike": 1,
+      "iteration": 28
+    },
+    {
+      "Hypothesis Beta": 1.1192640289664246,
+      "Hypothesis Spike": 1,
+      "iteration": 29
+    },
+    {
+      "Hypothesis Beta": 0.8674296224489827,
+      "Hypothesis Spike": 1,
+      "iteration": 30
+    },
+    {
+      "Hypothesis Beta": 1.261715814471243,
+      "Hypothesis Spike": 1,
+      "iteration": 31
+    },
+    {
+      "Hypothesis Beta": 0.9913481399416928,
+      "Hypothesis Spike": 1,
+      "iteration": 32
+    },
+    {
+      "Hypothesis Beta": 0.7660417445004015,
+      "Hypothesis Spike": 1,
+      "iteration": 33
+    },
+    {
+      "Hypothesis Beta": 1.1171442107297462,
+      "Hypothesis Spike": 1,
+      "iteration": 34
+    },
+    {
+      "Hypothesis Beta": 0.874286773614583,
+      "Hypothesis Spike": 1,
+      "iteration": 35
+    },
+    {
+      "Hypothesis Beta": 0.6739293879945795,
+      "Hypothesis Spike": 1,
+      "iteration": 36
+    },
+    {
+      "Hypothesis Beta": 0.9849737209151488,
+      "Hypothesis Spike": 1,
+      "iteration": 37
+    },
+    {
+      "Hypothesis Beta": 0.7682795023138164,
+      "Hypothesis Spike": 1,
+      "iteration": 38
+    },
+    {
+      "Hypothesis Beta": 0.5909842325490947,
+      "Hypothesis Spike": 1,
+      "iteration": 39
+    },
+    {
+      "Hypothesis Beta": 0.8653697690897418,
+      "Hypothesis Spike": 1,
+      "iteration": 40
+    },
+    {
+      "Hypothesis Beta": 0.673065375958687,
+      "Hypothesis Spike": 1,
+      "iteration": 41
+    },
+    {
+      "Hypothesis Beta": 0.5168180565397075,
+      "Hypothesis Spike": 1,
+      "iteration": 42
+    },
+    {
+      "Hypothesis Beta": 0.7579998162582336,
+      "Hypothesis Spike": 1,
+      "iteration": 43
+    },
+    {
+      "Hypothesis Beta": 0.5881033057175987,
+      "Hypothesis Spike": 1,
+      "iteration": 44
+    },
+    {
+      "Hypothesis Beta": 0.45087920105015716,
+      "Hypothesis Spike": 1,
+      "iteration": 45
+    },
+    {
+      "Hypothesis Beta": 0.6622288265424197,
+      "Hypothesis Spike": 1,
+      "iteration": 46
+    },
+    {
+      "Hypothesis Beta": 0.5126932850650998,
+      "Hypothesis Spike": 1,
+      "iteration": 47
+    },
+    {
+      "Hypothesis Beta": 0.392530796377967,
+      "Hypothesis Spike": 1,
+      "iteration": 48
+    },
+    {
+      "Hypothesis Beta": 0.5772511711440691,
+      "Hypothesis Spike": 1,
+      "iteration": 49
+    },
+    {
+      "Hypothesis Beta": 0.44605772315677666,
+      "Hypothesis Spike": 1,
+      "iteration": 50
+    },
+    {
+      "Hypothesis Beta": 0.34110296476695035,
+      "Hypothesis Spike": 1,
+      "iteration": 51
+    },
+    {
+      "Hypothesis Beta": 0.502179364795783,
+      "Hypothesis Spike": 1,
+      "iteration": 52
+    },
+    {
+      "Hypothesis Beta": 0.38739550998532235,
+      "Hypothesis Spike": 1,
+      "iteration": 53
+    },
+    {
+      "Hypothesis Beta": 0.2959271256832319,
+      "Hypothesis Spike": 1,
+      "iteration": 54
+    },
+    {
+      "Hypothesis Beta": 0.4361031325858141,
+      "Hypothesis Spike": 1,
+      "iteration": 55
+    },
+    {
+      "Hypothesis Beta": 0.33591727780258557,
+      "Hypothesis Spike": 1,
+      "iteration": 56
+    },
+    {
+      "Hypothesis Beta": 0.2563579225335543,
+      "Hypothesis Spike": 1,
+      "iteration": 57
+    },
+    {
+      "Hypothesis Beta": 0.3781279357369892,
+      "Hypothesis Spike": 1,
+      "iteration": 58
+    },
+    {
+      "Hypothesis Beta": 0.29086764287460626,
+      "Hypothesis Spike": 1,
+      "iteration": 59
+    },
+    {
+      "Hypothesis Beta": 0.22178657769189034,
+      "Hypothesis Spike": 1,
+      "iteration": 60
+    }
+  ],
+  "footnotes": [],
+  "name": "containerSequentialTests_tableIterative",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "iteration",
+        "title": "Observations",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Hypothesis Spike",
+        "title": "Hypothesis Spike",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Hypothesis Beta",
+        "title": "Hypothesis Beta",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": ""
+}

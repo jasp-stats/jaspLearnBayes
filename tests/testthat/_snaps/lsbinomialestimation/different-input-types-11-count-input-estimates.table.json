@@ -1,0 +1,63 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "Models 1",
+      "posterior": "spike at 0.5",
+      "posteriorEst": 0.5,
+      "prior": "spike at 0.5",
+      "priorEst": 0.5
+    },
+    {
+      "hypothesis": "Models 2",
+      "posterior": "beta(4, 7)",
+      "posteriorEst": 0.36363636363636365,
+      "prior": "beta(1, 1)",
+      "priorEst": 0.5
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "These results are based on 3 successes and 6 failures."
+    }
+  ],
+  "name": "estimatesContainer_estimatesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "prior",
+        "title": "Prior (θ)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorEst",
+        "title": "Prior Mean",
+        "type": "number"
+      },
+      {
+        "name": "posterior",
+        "title": "Posterior (θ)",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posteriorEst",
+        "title": "Posterior Mean",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Estimation Summary"
+}

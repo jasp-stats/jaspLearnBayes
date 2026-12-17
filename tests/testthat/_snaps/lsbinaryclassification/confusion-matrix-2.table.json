@@ -1,0 +1,221 @@
+{
+  "casesAcrossColumns": true,
+  "data": [
+    {
+      "add1": "Sensitivity",
+      "add1_lower": 0.8542578342282636,
+      "add1_upper": 0.9514318440736587,
+      "add1_value": 0.9084591919445288,
+      "add2": "False negative rate",
+      "add2_lower": 0.04856815592634134,
+      "add2_upper": 0.1457421657717364,
+      "add2_value": 0.0915408080554712,
+      "head": "Positive condition",
+      "neg": "False negative",
+      "neg_lower": 0.0057093739036973915,
+      "neg_upper": 0.01801313336386006,
+      "neg_value": 0.011063330524145848,
+      "pos": "True positive",
+      "pos_lower": 0.09123841524454354,
+      "pos_upper": 0.12969582042926006,
+      "pos_value": 0.1098037855344599,
+      "tot": "Prevalence",
+      "tot_lower": 0.10135187066831802,
+      "tot_upper": 0.14172979593409044,
+      "tot_value": 0.12086711605860574
+    },
+    {
+      "add1": "False positive rate",
+      "add1_lower": 0.4441925764871193,
+      "add1_upper": 0.5100520172590646,
+      "add1_value": 0.4769870196013436,
+      "add2": "Specificity",
+      "add2_lower": 0.48994798274093543,
+      "add2_upper": 0.5558074235128807,
+      "add2_value": 0.5230129803986564,
+      "head": "Negative condition",
+      "neg": "True negative",
+      "neg_lower": 0.4291579362143452,
+      "neg_upper": 0.49064299358137525,
+      "neg_value": 0.45979800138748744,
+      "pos": "False positive",
+      "pos_lower": 0.38909994599882075,
+      "pos_upper": 0.450411060204435,
+      "pos_value": 0.41933488255390683,
+      "tot": "Rareness",
+      "tot_lower": 0.8582702040659096,
+      "tot_upper": 0.8986481293316819,
+      "tot_value": 0.8791328839413942
+    },
+    {
+      "add1": "Accuracy",
+      "add1_lower": 0.5385409810076845,
+      "add1_upper": 0.5998321127511256,
+      "add1_value": 0.5696017869219473,
+      "add2": "",
+      "add2_lower": "",
+      "add2_upper": "",
+      "add2_value": "",
+      "head": "True/Total",
+      "neg": "Negative predictive value",
+      "neg_lower": 0.9618403875532151,
+      "neg_upper": 0.9878037801249143,
+      "neg_value": 0.9765012929470626,
+      "pos": "Positive predictive value",
+      "pos_lower": 0.1740710926510794,
+      "pos_upper": 0.24271576045581475,
+      "pos_value": 0.20751578223418038,
+      "tot": "",
+      "tot_lower": "",
+      "tot_upper": "",
+      "tot_value": ""
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Parameter estimates are based on 40000 MCMC samples."
+    }
+  ],
+  "name": "tables_confusionMatrix",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "head",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "pos",
+        "overTitle": "Positive test",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pos_value",
+        "overTitle": "Positive test",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pos_lower",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pos_upper",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "name": "neg",
+        "overTitle": "Negative test",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "neg_value",
+        "overTitle": "Negative test",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "neg_lower",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "neg_upper",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "name": "add1",
+        "overTitle": "Positive/Total",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add1_value",
+        "overTitle": "Positive/Total",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add1_lower",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add1_upper",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "name": "add2",
+        "overTitle": "Negative/Total",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add2_value",
+        "overTitle": "Negative/Total",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add2_lower",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "add2_upper",
+        "title": "Upper 95% CI",
+        "type": "number"
+      },
+      {
+        "name": "tot",
+        "overTitle": "Total",
+        "title": "Outcome",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tot_value",
+        "overTitle": "Total",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tot_lower",
+        "title": "Lower 95% CI",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tot_upper",
+        "title": "Upper 95% CI",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Confusion Matrix"
+}
