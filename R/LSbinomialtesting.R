@@ -661,7 +661,9 @@ LSbinomialtestingInternal <- function(jaspResults, dataset, options, state = NUL
 
           if (options[[ifelse (type == "Prior", "priorPredictivePerformanceDistributionPlotMarginalCiType", "posteriorPredictionDistributionPlotMarginalCiType")]] == "central") {
 
-            dfCI <- .marginalCentralBinomialLS(allLinesNew, NULL, options[["priorPredictivePerformanceDistributionPlotMarginalCiMass"]], 0, predictionN, TRUE)
+            dfCI <- .marginalCentralBinomialLS(allLinesNew, NULL,
+                                               options[[ifelse (type == "Prior", "priorPredictivePerformanceDistributionPlotMarginalCiMass", "posteriorPredictionDistributionPlotMarginalCiMass")]],
+                                               0, predictionN, TRUE)
 
           } else if (options[[ifelse (type == "Prior", "priorPredictivePerformanceDistributionPlotMarginalCiType", "posteriorPredictionDistributionPlotMarginalCiType")]] == "HPD") {
 

@@ -621,7 +621,7 @@
   # spikes have always the highest density - use them first
   if (length(spikes) != 0) {
     spikes.df   <- do.call(rbind, spikes)
-    spikes.df   <- spikes.df[order(spikes.df$y),]
+    spikes.df   <- spikes.df[order(spikes.df$y, decreasing = TRUE), ]
 
     i        <- 1
     while(temp.cov < coverage & i <= nrow(spikes.df)) {
