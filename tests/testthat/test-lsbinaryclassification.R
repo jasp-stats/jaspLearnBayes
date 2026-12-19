@@ -370,3 +370,81 @@ test_that("Analysis handles errors", {
                              "JAGS requires strictly positive parameters for Beta priors. Set {\u03B1, \u03B2} > 0 for the prior distributions of Prevalence, Sensitivity, and Specificity.")
 
 })
+
+test_that(".bcTexts provides notation and interpretation for all statistics", {
+  statNames <- names(jaspLearnBayes:::.bcTexts("statistic"))
+  expect_setequal(names(jaspLearnBayes:::.bcTexts("notation")), statNames)
+  expect_setequal(names(jaspLearnBayes:::.bcTexts("interpretation")), statNames)
+  expect_false(anyNA(jaspLearnBayes:::.bcTexts("notation")[statNames]))
+  expect_false(anyNA(jaspLearnBayes:::.bcTexts("interpretation")[statNames]))
+})
+
+test_that(".bcFillPlotROC uses prevalence rather than sensitivity", {
+  summary <- data.frame(
+    variable = c("prevalence", "sensitivity", "specificity", "falsePositiveRate"),
+    estimate = c(0.1, 0.8, 0.8, 0.2),
+    stringsAsFactors = FALSE
+  )
+  opts <- jaspTools::analysisOptions("LSbinaryclassification")
+  opts$ci <- FALSE
+  opts$inputType <- "pointEstimates"
+
+  captured <- NULL
+  testthat::with_mocked_bindings(
+    jaspLearnBayes:::.bcFillPlotROC.default(NULL, summary, NULL, opts),
+    .bcVaryingThreshold = function(prevalence, sensitivity, specificity) {
+      captured <<- list(prevalence = prevalence, sensitivity = sensitivity, specificity = specificity)
+      data.frame(falsePositiveRate = c(0, 1), sensitivity = c(0, 1))
+    },
+    .package = "jaspLearnBayes"
+  )
+  expect_equal(captured$prevalence, 0.1)
+  expect_equal(captured$sensitivity, 0.8)
+  expect_equal(captured$specificity, 0.8)
+})
+
+test_that("Rare-event icon plot uses merged rectangles matching the serpentine grid", {
+  outs <- factor(c("True positive", "False positive", "False negative", "True negative"),
+                 levels = c("False negative", "True positive", "True negative", "False positive"))
+  counts <- c(13L, 25L, 2L, 60L)
+  xside <- 10L
+  yside <- 10L
+  rects <- jaspLearnBayes:::.bcIconPlotRects(counts, outs, xside, yside)
+  expect_lte(nrow(rects), 12L)
+
+  # Expand merged rectangles back into integer grid cells and verify exact equality.
+  expanded <- do.call(rbind, lapply(seq_len(nrow(rects)), function(i) {
+    xs <- seq(rects$xmin[i] + 0.5, rects$xmax[i] - 0.5)
+    ys <- seq(rects$ymin[i] + 0.5, rects$ymax[i] - 0.5)
+    grid <- expand.grid(x = as.integer(xs), y = as.integer(ys), KEEP.OUT.ATTRS = FALSE)
+    grid$outcome <- rects$outcome[i]
+    grid
+  }))
+  expected <- data.frame(
+    x = rep(c(1:xside, xside:1), times = yside / 2L),
+    y = rep(seq_len(yside), each = xside),
+    outcome = rep(outs, counts)
+  )
+  expanded <- expanded[order(expanded$y, expanded$x), ]
+  expected <- expected[order(expected$y, expected$x), ]
+  rownames(expanded) <- rownames(expected) <- NULL
+  expect_equal(expanded, expected)
+
+  opts <- jaspTools::analysisOptions("LSbinaryclassification")
+  opts$colorTruePositive <- "darkgreen"
+  opts$colorFalseNegative <- "red"
+  opts$colorFalsePositive <- "darkorange"
+  opts$colorTrueNegative <- "steelblue"
+
+  for (est in list(c(0.008, 0.198, 0.002, 0.792), c(0.00008, 0.1999, 0.00002, 0.8000))) {
+    summaryRare <- data.frame(
+      variable = c("truePositive", "falsePositive", "falseNegative", "trueNegative"),
+      estimate = est,
+      stringsAsFactors = FALSE
+    )
+    p <- jaspLearnBayes:::.bcFillPlotIconPlot.default(NULL, summaryRare, NULL, opts)
+    expect_true(inherits(p$layers[[1]]$geom, "GeomRect"))
+    expect_lte(nrow(p$data), 12L)
+    expect_no_error(ggplot2::ggplot_build(p))
+  }
+})

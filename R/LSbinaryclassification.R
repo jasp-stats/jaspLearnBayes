@@ -903,25 +903,25 @@ model{
   }
 
   data$n <- .bcRoundPreserveSum(npoints*data$prop, digits = 0)
-  data <- data.frame(
-    outcome = rep(data$out, data$n),
-    x = rep(c(1:xside,xside:1), times = yside/2),
-    y = rep(seq_len(yside), each = xside),
-    img = system.file("icons", "person.png", package = "jaspLearnBayes")
-  )
-
-  plot <- ggplot2::ggplot(data=data, mapping = ggplot2::aes(x=x,y=y))
 
   if(npoints <= 1e2) {
-    plot <- plot +
+    data <- data.frame(
+      outcome = rep(data$out, data$n),
+      x = rep(c(1:xside,xside:1), times = yside/2),
+      y = rep(seq_len(yside), each = xside),
+      img = system.file("icons", "person.png", package = "jaspLearnBayes")
+    )
+
+    plot <- ggplot2::ggplot(data=data, mapping = ggplot2::aes(x=x,y=y)) +
       ggplot2::geom_raster(mapping = ggplot2::aes(fill=outcome), alpha = 0) +
       geom_png(mapping = ggplot2::aes(w=0.75,h=0.75,img=img,col=outcome)) +
       ggplot2::scale_fill_manual (name = "", values = .bcGetColors(options)[["values"]], labels = .bcGetColors(options)[["labels"]]) +
       ggplot2::scale_color_manual(name = "", values = .bcGetColors(options)[["values"]], labels = .bcGetColors(options)[["labels"]]) +
       ggplot2::guides(fill=ggplot2::guide_legend(ncol=2, override.aes = list(alpha = 1)), col = FALSE)
   } else {
-    plot <- plot +
-      ggplot2::geom_tile(mapping = ggplot2::aes(fill=outcome)) +
+    rectData <- .bcIconPlotRects(data$n, data$out, xside, yside)
+    plot <- ggplot2::ggplot(data = rectData) +
+      ggplot2::geom_rect(mapping = ggplot2::aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax, fill = outcome)) +
       ggplot2::scale_fill_manual (name = "", values = .bcGetColors(options)[["values"]], labels = .bcGetColors(options)[["labels"]]) +
       ggplot2::guides(fill=ggplot2::guide_legend(ncol=2))
   }
@@ -1032,7 +1032,7 @@ model{
 }
 
 .bcFillPlotROC.default <- function(results, summary, dataset, options, ...) {
-  prevalence  <- .bcExtract(summary, "sensitivity")
+  prevalence  <- .bcExtract(summary, "prevalence")
   sensitivity <- .bcExtract(summary, "sensitivity")
   specificity <- .bcExtract(summary, "specificity")
 
@@ -2209,7 +2209,11 @@ model{
       falseOmissionRate       = gettext("Proportion of false negatives in the pool of those that test negative."),
       falsePositiveRate       = gettext("Complement proportion to specificity."),
       falseNegativeRate       = gettext("Complement proportion to sensitivity."),
-      accuracy                = gettext("Proportion of the population that is true positive or true negative.")
+      accuracy                = gettext("Proportion of the population that is true positive or true negative."),
+      pretestOdds             = gettext("Ratio of the probability of having the condition to the probability of not having the condition."),
+      positiveLikelihoodRatio = gettext("Ratio of the true positive rate to the false positive rate."),
+      negativeLikelihoodRatio = gettext("Ratio of the false negative rate to the true negative rate."),
+      fMeasure                = gettext("Harmonic mean of sensitivity and positive predictive value.")
    ),
    notation = c(
      prevalence              = gettext("P(Condition = positive)"),
@@ -2225,7 +2229,11 @@ model{
      falseOmissionRate       = gettext("P(Condition = positive | Test = negative)"),
      falsePositiveRate       = gettext("P(Test = positive | Condition = negative)"),
      falseNegativeRate       = gettext("P(Test = negative | Condition = positive)"),
-     accuracy                = gettextf("P(Condition = positive %1$s Test = positive %2$s Condition = negative %1$s Test = negative)", "\u2227", "\u2228")
+     accuracy                = gettextf("P(Condition = positive %1$s Test = positive %2$s Condition = negative %1$s Test = negative)", "\u2227", "\u2228"),
+     pretestOdds             = gettext("P(Condition = positive) / P(Condition = negative)"),
+     positiveLikelihoodRatio = gettext("P(Test = positive | Condition = positive) / P(Test = positive | Condition = negative)"),
+     negativeLikelihoodRatio = gettext("P(Test = negative | Condition = positive) / P(Test = negative | Condition = negative)"),
+     fMeasure                = gettext("2 / (1 / Sensitivity + 1 / PPV)")
    ),
    footnote = c(
      ci  = gettextf("Central credible intervals are based on %i samples.", options[["samples"]]*options[["chains"]]),
@@ -2293,6 +2301,61 @@ geom_png <- function(mapping = NULL, data = NULL) {
   ggplot2::layer(data = data, mapping = mapping, geom = GeomPNG,
                  stat = ggplot2::StatIdentity, position = ggplot2::PositionIdentity,
                  show.legend = FALSE)
+}
+
+.bcIconPlotRects <- function(counts, outcomes, xside, yside) {
+  rects <- list()
+  pos <- 1L
+  for (k in seq_along(counts)) {
+    n <- as.integer(counts[k])
+    if (n <= 0L) next
+    endPos <- pos + n - 1L
+    y1 <- (pos - 1L) %/% xside + 1L
+    y2 <- (endPos - 1L) %/% xside + 1L
+    c1 <- (pos - 1L) %% xside + 1L
+    c2 <- (endPos - 1L) %% xside + 1L
+
+    addRowRect <- function(y, colStart, colEnd) {
+      xRange <- if (y %% 2L == 1L) c(colStart, colEnd) else c(xside - colEnd + 1L, xside - colStart + 1L)
+      rects[[length(rects) + 1L]] <<- data.frame(
+        outcome = outcomes[k],
+        xmin = xRange[1L] - 0.5,
+        xmax = xRange[2L] + 0.5,
+        ymin = y - 0.5,
+        ymax = y + 0.5
+      )
+    }
+
+    if (y1 == y2) {
+      addRowRect(y1, c1, c2)
+    } else {
+      yFullStart <- y1
+      yFullEnd <- y2
+      if (c1 > 1L) {
+        addRowRect(y1, c1, xside)
+        yFullStart <- y1 + 1L
+      }
+      if (c2 < xside) {
+        yFullEnd <- y2 - 1L
+      }
+      if (yFullStart <= yFullEnd) {
+        rects[[length(rects) + 1L]] <- data.frame(
+          outcome = outcomes[k],
+          xmin = 0.5,
+          xmax = xside + 0.5,
+          ymin = yFullStart - 0.5,
+          ymax = yFullEnd + 0.5
+        )
+      }
+      if (c2 < xside) {
+        addRowRect(y2, 1L, c2)
+      }
+    }
+    pos <- endPos + 1L
+  }
+  out <- do.call(rbind, rects)
+  out$outcome <- factor(out$outcome, levels = levels(outcomes))
+  out
 }
 
 .bcGetColors <- function(options) {
