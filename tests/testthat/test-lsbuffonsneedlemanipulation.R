@@ -39,3 +39,27 @@ test_that("Summary Table results match", {
   table <- results[["results"]][["summaryTable"]]
   jaspTools::expect_snapshot_table(table, "summary")
 })
+
+test_that("Manipulation summary table and CI annotations include the selected beta prior", {
+  opts <- options
+  opts$numberOfCrosses <- 48
+  opts$numberOfThrows <- 100
+  opts$priorAlpha <- 3
+  opts$priorBeta <- 7
+  res <- jaspTools::runAnalysis("LSBuffonsneedlemanipulation", NULL, opts)
+
+  row <- res[["results"]][["summaryTable"]][["data"]][[1]]
+  ratio <- 2 * opts$lengthToDistanceProportion / 100
+  expectedPi <- ratio / rev(qbeta(c(.025, .5, .975), 51, 59))
+  expectedProp <- round(qbeta(c(.025, .975), 51, 59), 2)
+  expect_equal(c(row$lowerCI, row$Median, row$upperCI), expectedPi)
+  expect_equal(row$Mass, pbeta(ratio / 3, 51, 59) - pbeta(ratio / 3.2, 51, 59))
+
+  propPlot <- res[["state"]][["figures"]][[res[["results"]][["propDistPlot"]][["data"]]]][["obj"]]
+  propText <- Filter(function(l) inherits(l$geom, "GeomText"), propPlot$layers)[[1]]
+  expect_equal(propText$aes_params$label, sprintf("95%% CI: [%s, %s]", expectedProp[1], expectedProp[2]))
+
+  piPlot <- res[["state"]][["figures"]][[res[["results"]][["piDistPlot"]][["data"]]]][["obj"]]
+  piText <- Filter(function(l) inherits(l$geom, "GeomText"), piPlot$layers)[[1]]
+  expect_equal(piText$aes_params$label, sprintf("95%% CI: [%s, %s]", round(expectedPi[1], 2), round(expectedPi[3], 2)))
+})

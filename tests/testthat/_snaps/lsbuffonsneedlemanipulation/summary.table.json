@@ -4,11 +4,11 @@
     {
       "MLE": 16,
       "Mass": 0,
-      "Median": 16.438135754762413,
+      "Median": 15.197557190013056,
       "NumCrosses": 10,
       "NumObservations": 100,
-      "lowerCI": 9.663646180267012,
-      "upperCI": 32.31613438876256
+      "lowerCI": 9.1662795496253153,
+      "upperCI": 28.75772530880246
     }
   ],
   "footnotes": [],

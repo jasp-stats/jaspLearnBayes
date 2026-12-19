@@ -44,14 +44,11 @@ LSBuffonsneedlemanipulationInternal <- function(jaspResults, dataset, options, s
                             overtitle = gettextf("%s%% Credible Interval", options[["ciLevel"]]*100))
 
   # fill in the table
-  CI95lower <- 2 * l / (qbeta((1-options[["ciLevel"]])/2, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE) * d)
-  med <- 2 * l / (qbeta(.5, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE) * d)
-  CI95upper <- 2 * l / (qbeta(1-(1-options[["ciLevel"]])/2, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE) * d)
-  mass <- pbeta(2*l/(options[["min"]]*d), options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]]) - pbeta(2*l/(options[["max"]]*d), options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]])
+  posterior <- .buffonsNeedlePosterior(options[["numberOfCrosses"]], options)
   MLE <- 2*l/(options[["numberOfCrosses"]]/options[["numberOfThrows"]]*d)
 
-  summaryTable$addRows(list(NumCrosses = options[["numberOfCrosses"]], NumObservations = options[["numberOfThrows"]], Mass = mass,
-                           lowerCI = CI95lower, Median = med, upperCI = CI95upper, MLE = MLE))
+  summaryTable$addRows(list(NumCrosses = options[["numberOfCrosses"]], NumObservations = options[["numberOfThrows"]], Mass = posterior$mass,
+                           lowerCI = posterior$pi[1], Median = posterior$pi[2], upperCI = posterior$pi[3], MLE = MLE))
   jaspResults[["summaryTable"]] <- summaryTable
 }
 
@@ -99,14 +96,9 @@ LSBuffonsneedlemanipulationInternal <- function(jaspResults, dataset, options, s
     }
 
     if (options[["priorPosteriorProportionCi"]]){
-        propCI95upper <- qbeta((1-options[["ciLevel"]])/2, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE)
-        propCI95upper <- round(propCI95upper, digit = 2)
-
-      propmed <- qbeta(.5, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE)
-      propmed <- round(propmed, digit = 2)
-
-      propCI95lower <- qbeta(1-(1-options[["ciLevel"]])/2, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE)
-      propCI95lower <- round(propCI95lower, digit = 2)
+      interval <- .buffonsNeedlePosterior(options[["numberOfCrosses"]], options)$proportion
+      propCI95lower <- round(interval[1], 2)
+      propCI95upper <- round(interval[3], 2)
 
       propDistPlot$plotObject <- propDistPlot$plotObject +
         ggplot2::annotate("text", x = 0.75, y = 1.6*max(propPost),
@@ -140,14 +132,9 @@ LSBuffonsneedlemanipulationInternal <- function(jaspResults, dataset, options, s
     # values
 
 
-    CI95lower <- 2 * l / (qbeta((1-options[["ciLevel"]])/2, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE) * d)
-    CI95lower <- round(CI95lower, digit = 2)
-
-    med <- 2 * l / (qbeta(.5, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE) * d)
-    med <- round(med, digit = 2)
-
-    CI95upper <- 2 * l / (qbeta(1-(1-options[["ciLevel"]])/2, options[["numberOfCrosses"]], options[["numberOfThrows"]] - options[["numberOfCrosses"]], lower.tail = FALSE) * d)
-    CI95upper <- round(CI95upper, digit = 2)
+    interval <- .buffonsNeedlePosterior(options[["numberOfCrosses"]], options)$pi
+    CI95lower <- round(interval[1], 2)
+    CI95upper <- round(interval[3], 2)
 
     xlimLower <- min(2,CI95lower-0.5)
     xlimUpperer <- max(4,CI95upper+0.5)
