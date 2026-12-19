@@ -37,18 +37,6 @@ LSBuffonsneedlesimulationInternal <- function(jaspResults, dataset, options, sta
   }
 }
 
-.buffonsNeedlePosterior <- function(crosses, options) {
-  # Use the same beta posterior for the plotted densities, intervals and mass.
-  a <- options[["priorAlpha"]] + crosses
-  b <- options[["priorBeta"]] + options[["numberOfThrows"]] - crosses
-  tail <- (1 - options[["ciLevel"]]) / 2
-  proportion <- qbeta(c(tail, 0.5, 1 - tail), a, b)
-  # Pi decreases as the crossing probability increases.
-  ratio <- 2 * options[["lengthToDistanceProportion"]] / 100
-  mass <- pbeta(ratio / options[["min"]], a, b) - pbeta(ratio / options[["max"]], a, b)
-  list(proportion = proportion, pi = ratio / rev(proportion), mass = mass)
-}
-
 .buffonsNeedleSimulationSummaryTable <- function(jaspResults, options){
   if(!is.null(jaspResults[["summaryTable"]])) return()
   crosses <- jaspResults[["simulateResults"]][["object"]][["k"]]

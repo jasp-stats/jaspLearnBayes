@@ -2054,3 +2054,41 @@ context("Learn Bayes - Binomial Testing")
   })
 
 }
+
+test_that(".marginalHPDBinomialLS selects highest-mass spikes first", {
+  spikes <- list(
+    data.frame(x = 0.2, y = 0.05, g = "s1"),
+    data.frame(x = 0.8, y = 0.90, g = "s2")
+  )
+  dens <- data.frame(x = seq(0, 1, length.out = 100), y = rep(0.05, 100), g = "d")
+  hpd <- jaspLearnBayes:::.marginalHPDBinomialLS(dens, spikes, coverage = 0.90)
+  expect_equal(hpd$xStart, 0.8)
+  expect_equal(hpd$xEnd, 0.8)
+})
+
+test_that("Posterior predictive marginal central CI uses posterior CI mass option", {
+  opts <- jaspTools::analysisOptions("LSbinomialtesting")
+  opts$models <- list(
+    list(name = "H0", type = "spike", spikePoint = "0.5", priorWeight = "1"),
+    list(name = "H1", type = "beta", betaPriorAlpha = "1", betaPriorBeta = "1",
+         truncationLower = "0", truncationUpper = "1", priorWeight = "1")
+  )
+  opts$dataInputType <- "counts"
+  opts$dataCountsSuccesses <- 6
+  opts$dataCountsFailures <- 4
+  opts$posteriorPredictionNumberOfFutureTrials <- 10
+  opts$posteriorPredictionDistributionPlot <- TRUE
+  opts$posteriorPredictionDistributionPlotType <- "marginal"
+  opts$posteriorPredictionDistributionPlotMarginalCi <- TRUE
+  opts$posteriorPredictionDistributionPlotMarginalCiType <- "central"
+  opts$posteriorPredictionDistributionPlotMarginalCiMass <- 0.50
+  opts$priorPredictivePerformanceDistributionPlotMarginalCiMass <- 0.99
+
+  res <- jaspTools::runAnalysis("LSbinomialtesting", NULL, opts)
+  plotName <- res[["state"]][["figures"]] |> names() |> _[1]
+  p <- res[["state"]][["figures"]][[plotName]][["obj"]]
+  segLayer <- Filter(function(l) inherits(l$geom, "GeomSegment"), p$layers)[[1]]
+  textLayer <- Filter(function(l) inherits(l$geom, "GeomText"), p$layers)[[1]]
+  expect_equal(segLayer$data$coverage, 0.50)
+  expect_match(textLayer$data$label, "50% CI", fixed = TRUE)
+})
