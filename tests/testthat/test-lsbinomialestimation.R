@@ -1548,3 +1548,42 @@ context("Learn Bayes - Binomial Estimation")
     expect_equal(getInterval("Prior", "Models 9") * 1e13, c(qgamma(p, 3), end(p)))
   })
 }
+
+test_that(".evaluatePriors validates truncation bounds and reports the model name", {
+  runWithBounds <- function(lower, upper) {
+    opts <- jaspTools::analysisOptions("LSbinomialestimation")
+    opts$dataInputType <- "counts"
+    opts$dataCountsSuccesses <- 3
+    opts$dataCountsFailures <- 2
+    opts$models <- list(list(
+      name = "Model A", type = "beta",
+      betaPriorAlpha = "1", betaPriorBeta = "1",
+      spikePoint = "0.5",
+      truncationLower = lower, truncationUpper = upper
+    ))
+    jaspTools::runAnalysis("LSbinomialestimation", NULL, opts)
+  }
+
+  resUpper <- runWithBounds("0", "1.5")
+  expect_true(resUpper[["results"]][["error"]])
+  expect_identical(resUpper[["results"]][["errorMessage"]],
+                   "The truncation range for model/hypothesis 'Model A' must be within [0, 1] interval.")
+
+  resLower <- runWithBounds("1.5", "1")
+  expect_true(resLower[["results"]][["error"]])
+  expect_identical(resLower[["results"]][["errorMessage"]],
+                   "The truncation range for model/hypothesis 'Model A' must be within [0, 1] interval.")
+
+  resOrder <- runWithBounds("0.8", "0.2")
+  expect_true(resOrder[["results"]][["error"]])
+  expect_identical(resOrder[["results"]][["errorMessage"]],
+                   "The lower truncation limit for model/hypothesis 'Model A' must be less than or equal to the upper truncation limit.")
+
+  valid <- jaspLearnBayes:::.evaluatePriors(list(list(
+    name = "Model A", type = "beta",
+    betaPriorAlpha = "1", betaPriorBeta = "1",
+    truncationLower = "0.2", truncationUpper = "0.2"
+  )), "binEst")
+  expect_equal(valid[[1]]$truncationLower, 0.2)
+  expect_equal(valid[[1]]$truncationUpper, 0.2)
+})
