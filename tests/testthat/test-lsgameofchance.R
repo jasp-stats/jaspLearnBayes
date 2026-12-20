@@ -1,15 +1,8 @@
 context("Learn Bayes - Game of Chance")
 
-playerTable <- function(...) {
-  players <- list(...)
-  Map(function(index, values) {
-    list(levels = c("p(win 1 point)", "Points gained"), name = paste("", index), values = values)
-  }, seq_along(players), players)
-}
-
 ## two players
 options <- jaspTools::analysisOptions("LSgameofchance")
-options$players <- playerTable(c(1, 1), c(2, 3))
+options$players <- chancePlayerTable(list(c(1, 1), c(2, 3)))
 options$pointsToWin <- 4
 options$numberOfSimulatedGames <- 500
 options$ci <- TRUE
@@ -33,7 +26,7 @@ test_that("Game of Chance summaryTable two-player results match", {
 ## three players
 options <- jaspTools::analysisOptions("LSgameofchance")
 options$pointsToWin <- 4
-options$players <- playerTable(c(1, 1), c(1, 2), c(2, 3))
+options$players <- chancePlayerTable(list(c(1, 1), c(1, 2), c(2, 3)))
 
 set.seed(1)
 dataset <- NULL
