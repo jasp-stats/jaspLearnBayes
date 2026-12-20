@@ -2,7 +2,7 @@ context("Learn Bayes - Game of Chance input checks")
 
 .gameOfChanceInputOptions <- function(winProbabilities, points, pointsToWin = 4) {
   options <- jaspTools::analysisOptions("LSgameofchance")
-  options$players <- Map(function(p, x) list(values = c(p, x)), winProbabilities, points)
+  options$players <- chancePlayerTable(Map(c, winProbabilities, points))
   options$pointsToWin <- pointsToWin
   options$numberOfSimulatedGames <- 100
   options$ci <- FALSE
