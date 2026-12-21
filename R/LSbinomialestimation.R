@@ -861,7 +861,9 @@ LSbinomialestimationInternal <- function(jaspResults, dataset, options, state = 
 
     }
 
-    yName  <- bquote("P("~{.(options[["sequentialAnalysisIntervalEstimatePlotLower"]])<=theta}<=.(options[["sequentialAnalysisIntervalEstimatePlotUpper"]])~")")
+    # Construct the plotmath group explicitly so covr cannot insert a counter into the label.
+    lowerExpr <- call("{", call("<=", options[["sequentialAnalysisIntervalEstimatePlotLower"]], quote(theta)))
+    yName  <- bquote("P("~.(lowerExpr)<=.(options[["sequentialAnalysisIntervalEstimatePlotUpper"]])~")")
     xName  <- gettext("Observation")
 
     p <- .plotIterativeLS(plotDataLines, allCI = NULL, xName = xName, yName = yName, palette = options[["colorPalette"]])
