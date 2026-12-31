@@ -26,10 +26,10 @@ Form {
 	SimpleTableView
 	{
 		name:				"players"
-		cornerText:			"Player"
-		buttonAddText:		"Add player"
-		buttonDeleteText:	"Delete player"
-		values:				["Prior skill parameter", "Points gained"]
+		cornerText:			qsTr("Player")
+		buttonAddText:		qsTr("Add player")
+		buttonDeleteText:	qsTr("Delete player")
+		values:				[qsTr("Prior skill parameter"), qsTr("Points gained")]
 		columnName:			""
         initialColumnCount: 2
         buttonsInRow:       true

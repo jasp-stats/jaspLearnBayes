@@ -52,10 +52,10 @@
   }
 
   if (anyDuplicated(sapply(models, function(p)p$name)) != 0) {
-    .quitAnalysis(gettextf(
-      "Please remove duplicates from the %s names.",
-      ifelse (any(names(models[[p]]) %in% c("priorWeight")), "Hypothesis", "Model")
-    ))
+    .quitAnalysis(if (any(names(models[[p]]) %in% c("priorWeight")))
+      gettext("Please remove duplicate hypothesis names.")
+    else
+      gettext("Please remove duplicate model names."))
   }
 
   return(models)
@@ -1043,7 +1043,7 @@
   if (!is.null(CI)) {
     tempInt <- sapply(1:nrow(CI), function(i) {
       if (is.na(CI$xStart[i])) {
-        x <- "none"
+        x <- gettext("none")
         #x <- "~symbol(\\306)"
       } else if (CI$xStart[i] == CI$xEnd[i] && !isTRUE(CI[["isContinuous"]][i])) {
         x <- paste(c(
@@ -1057,11 +1057,11 @@
       return(x)
     }
     )
-    tempInt <- paste(tempInt, collapse = " and " )
+    tempInt <- paste(tempInt, collapse = gettext(" and ") )
     tempInt <- paste("'",tempInt,"'")
 
     # text for the coverage
-    tempCov <- paste0(c("'",round(CI$coverage[1]*100), "% CI'"), collapse = "")
+    tempCov <- encodeString(gettextf("%i%% CI", as.integer(round(CI$coverage[1] * 100))), quote = "'")
 
 
     if (CI$g[1] == "HPD") {
@@ -1085,7 +1085,7 @@
     PEl <- PE$l
     if (is.numeric(PE$l))
       PEl <- format(round(PEl, ifelse (PE$estimate == "mean", 3, nRound)), nsmall = ifelse (PE$estimate == "mean", 3, nRound))
-    tempPe    <- paste0("'", PE$estimate,"'",  "==", "' ", PEl, ifelse (is.null(tempLabel), " '", "; '"))
+    tempPe    <- paste0("'", .pointEstimateLabelLS(PE$estimate),"'",  "==", "' ", PEl, ifelse (is.null(tempLabel), " '", "; '"))
     if (!is.null(tempLabel)) {
       tempLabel <- paste(tempPe, tempLabel, sep = "~")
     } else {
@@ -1093,8 +1093,8 @@
     }
   }
 
-  if (nchar(tempLabel) > 75) {
-    tempO <- gregexpr(" and", substr(tempLabel, 1, 65))
+  if (nchar(tempLabel) > 75 && grepl(gettext(" and"), substr(tempLabel, 1, 65), fixed = TRUE)) {
+    tempO <- gregexpr(gettext(" and"), substr(tempLabel, 1, 65), fixed = TRUE)
     tempLabel <- c(paste(substr(tempLabel, 1, tempO[[1]][length(tempO[[1]])]-1), "'", sep = ""),
                     paste("'",substr(tempLabel, tempO[[1]][length(tempO[[1]])], nchar(tempLabel)), sep = ""))
   }
@@ -1487,12 +1487,11 @@
 .containerPlots2LS             <- function(jaspResults, options, analysis, type) {
 
   if (is.null(jaspResults[[paste0("containerPlots", type)]])) {
-    translatedType <- switch(type, "Prior" = gettext("Prior"), "Posterior" = gettext("Posterior"), type)
     containerPlots <- createJaspContainer(title = switch(
                          options[[ifelse (type == "Prior", "priorDistributionPlotType", "posteriorDistributionPlotType")]],
-                         "conditional" = gettextf("Conditional %s Plots", type),
-                         "joint"       = gettextf("Joint %s Plots", type),
-                         "marginal"    = gettextf("Marginal %s Plots", type)))
+                         "conditional" = if (type == "Prior") gettext("Conditional Prior Plots") else gettext("Conditional Posterior Plots"),
+                         "joint"       = if (type == "Prior") gettext("Joint Prior Plots") else gettext("Joint Posterior Plots"),
+                         "marginal"    = if (type == "Prior") gettext("Marginal Prior Plots") else gettext("Marginal Posterior Plots")))
     containerPlots$dependOn(c(
       ifelse (type == "Prior", "priorDistributionPlot", "posteriorDistributionPlot"),
       ifelse (type == "Prior", "priorDistributionPlotType", "posteriorDistributionPlotType")
@@ -1656,6 +1655,12 @@
 }
 
 # explanatory text
+.pointEstimateLabelLS <- function(estimate) {
+  return(switch(estimate,
+    "mean" = gettext("mean"),
+    "median" = gettext("median"),
+    "mode" = gettext("mode")))
+}
 .explanatoryTextLS  <- function(text, options = NULL, analysis = NULL, type = NULL) {
 
   estimation <- grepl("Est", analysis, fixed = TRUE)
@@ -1800,10 +1805,9 @@
     <ul><li>'Hypothesis' - the specified hypothesis names</li><li>'P(H)' - the prior probability of the hypothesis</li><li>'log(likelihood)' - the log of the marginal likelihood of the hypothesis</li><li>'P(H|data)' - the posterior probability of the hypothesis (after updating with the data)</li><li>%s</li></ul>",
       ifelse (options[["priorPredictivePerformanceBfComparison"]] == "inclusion",
              gettext("'Inclusion BF' - the inclusion Bayes factor for the hypothesis (change from prior to posterior odds for including the hypothesis)"),
-             gettextf("'BF' - the Bayes factor comparing the predictive performance of the current hypothesis to the %s",
-                      ifelse (options[["priorPredictivePerformanceBfComparison"]] == "best",
-                             "best performing hypothesis",
-                             "to the hypothesis specified in 'vs.' Dropdown menu"))
+             ifelse (options[["priorPredictivePerformanceBfComparison"]] == "best",
+                     gettext("'BF' - the Bayes factor comparing the predictive performance of the current hypothesis to the best performing hypothesis"),
+                     gettext("'BF' - the Bayes factor comparing the predictive performance of the current hypothesis to the hypothesis selected in the 'vs.' dropdown menu"))
       )
     )
 
@@ -2015,7 +2019,7 @@
       "The 'Prediction Summary' table displays numerical summaries for the individual models. The displayed point estimate can be changed using the 'Point estimate' option. The table is composed of the following columns:
     <ul><li>'Model' - the specified model names</li><li>'Posterior (%1$s)' - the estimated posterior distribution for parameter %1$s (used for prediction)</li>%2$s<li>'Posterior %4$s' - the %5$s of the specified posterior distribution</li><li>'Prediction%3$s' - the predictive distribution for new data</li><li>'Prediction %4$s' - the %5$s of predicted data</li></ul>",
       ifelse (binomial, "\u03B8", "\u03BC"),
-      ifelse (estimation, "", "<li>'P(H|data)' - the posterior probability of the hypothesis (after updating with the data)</li>"),
+      ifelse (estimation, "", gettext("<li>'P(H|data)' - the posterior probability of the hypothesis (after updating with the data)</li>")),
       ifelse (binomial, gettext(" (Successes)"), ""),
       switch(
         options[["posteriorPredictionSummaryTablePointEstimate"]],

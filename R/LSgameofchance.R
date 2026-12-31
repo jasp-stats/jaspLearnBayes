@@ -77,15 +77,15 @@ LSgameofchanceInternal <- function(jaspResults, dataset, options, state = NULL){
   # }
 
   ## Credible Interval Plot
-  ciPlot <- createJaspPlot(title = "Probability of Player A Winning",  width = 480, height = 320)
+  ciPlot <- createJaspPlot(title = gettext("Probability of Player A Winning"),  width = 480, height = 320)
   ciPlot$dependOn(c("players", "pointsToWin", "numberOfSimulatedGames", "ci"))
   ciPlot$addCitation("JASP Team (2018). JASP (Version 0.9.2) [Computer software].")
 
   # column specification
   ciPlot0 <- ggplot2::ggplot(data= NULL) +
     #ggplot2::ggtitle("Probability of Player 1 Winning") +
-    ggplot2::xlab("Number of Simulated Games") +
-    ggplot2::ylab("p(A Wins the Game)") +
+    ggplot2::xlab(gettext("Number of Simulated Games")) +
+    ggplot2::ylab(gettext("p(A Wins the Game)")) +
     ggplot2::coord_cartesian(xlim = c(0, numberOfSimulatedGames), ylim = c(0, 1))
 
   ## fill in the table and the plot

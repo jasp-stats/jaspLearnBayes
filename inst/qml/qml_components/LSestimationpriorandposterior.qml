@@ -34,7 +34,7 @@ Section
 		Layout.columnSpan:	2
 		name:				"priorAndPosteriorPointEstimate"
 		label:				qsTr("Point estimate")
-		values:				["mean", "median", "mode"]
+		values:				[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 	}
 
 
@@ -77,7 +77,7 @@ Section
 					{
 						name:		"priorDistributionPlotIndividualPointEstimateType"
 						label:		""
-						values:		["mean", "median", "mode"]
+						values:		[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -92,7 +92,7 @@ Section
 					{
 						name:		"priorDistributionPlotIndividualCiType"
 						label:		""
-						values:		["central", "HPD", "custom"]
+						values:		[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }]
 						id:			plotsPriorIndividualType
 					}
 				}
@@ -184,7 +184,7 @@ Section
 					{
 						name:	"posteriorDistributionPlotIndividualPointEstimateType"
 						label:	""
-						values:	["mean", "median", "mode"]
+						values:	[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -199,7 +199,7 @@ Section
 					{
 						name:		"posteriorDistributionPlotIndividualCiType"
 						label:		""
-						values:		["central", "HPD", "custom", "support"]
+						values:		[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }, { value: "support", label: qsTr("Support") }]
 						id:			plotsPosteriorIndividualType
 					}
 				}

@@ -115,7 +115,7 @@
 .summaryBinomialLS     <- function(jaspResults, data, options, analysis) {
 
   if (is.null(jaspResults[["summaryContainer"]])) {
-    summaryContainer <- createJaspContainer("Data Input")
+    summaryContainer <- createJaspContainer(gettext("Data Input"))
     summaryContainer$position <- 1
     jaspResults[["summaryContainer"]] <- summaryContainer
   } else {
@@ -847,7 +847,7 @@
   } else {
     tempMean <- stats::integrate(function(x) x * .dbetaLS(x, alpha, beta, lower, upper), lower, upper)$value
     if (tempMean < lower || tempMean > upper)
-      stop("Mean is outside of the truncation bounds -- numerical precision error.")
+      stop(gettext("Mean is outside of the truncation bounds -- numerical precision error."))
     return(tempMean)
   }
 }
@@ -1106,7 +1106,7 @@
 .dataProportionBinomialLS   <- function(data) {
 
   theta <- data$nSuccesses / (data$nSuccesses + data$nFailures)
-  dat   <- data.frame(x = theta, y = 0, g = "Sample proportion")
+  dat   <- data.frame(x = theta, y = 0, g = gettext("Sample proportion"))
 
   return(dat)
 }

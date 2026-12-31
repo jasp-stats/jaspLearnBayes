@@ -435,7 +435,7 @@ LSgaussianestimation   <- function(jaspResults, dataset, options, state = NULL) 
           dfPointEstimate <- NULL
 
         if (type == "Posterior" && options[["posteriorDistributionPlotObservedProportion"]]) {
-          dfPointsPP <- data.frame(x = data[["mean"]], y = 0, g = "Sample Mean")
+          dfPointsPP <- data.frame(x = data[["mean"]], y = 0, g = gettext("Sample mean"))
           if (anyNA(dfPointsPP$x)) dfPointsPP <- NULL
         } else
           dfPointsPP <- NULL

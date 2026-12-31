@@ -679,27 +679,21 @@ LSbinomialtestingInternal <- function(jaspResults, dataset, options, state = NUL
             if (options[[ifelse (type == "Prior", "priorPredictivePerformanceDistributionPlotMarginalCiUpper", "posteriorPredictionDistributionPlotMarginalCiUpper")]]
                 > predictionN) {
 
-              plotsPredictions$setError("The upper CI limit is higher than the number of future
-                                       observations. Please change the value of the upper CI limit
-                                       in the settings panel.")
+              plotsPredictions$setError(gettext("The upper CI limit is higher than the number of future observations. Please, change the value of the upper CI limit in the settings panel."))
 
               return()
             }
             if (options[[ifelse (type == "Prior", "priorPredictivePerformanceDistributionPlotMarginalCiLower", "posteriorPredictionDistributionPlotMarginalCiLower")]]
                 > predictionN) {
 
-              plotsPredictions$setError("The lower CI limit is higher than the number of future
-                                       observations. Please change the value of the lower CI limit
-                                       in the settings panel.")
+              plotsPredictions$setError(gettext("The lower CI limit is higher than the number of future observations. Please, change the value of the lower CI limit in the settings panel."))
 
               return()
             }
             if (options[[ifelse (type == "Prior", "priorPredictivePerformanceDistributionPlotMarginalCiLower", "posteriorPredictionDistributionPlotMarginalCiLower")]] >
                 options[[ifelse (type == "Prior", "priorPredictivePerformanceDistributionPlotMarginalCiUpper", "posteriorPredictionDistributionPlotMarginalCiUpper")]]) {
 
-              plotsPredictions$setError("The lower CI limit is higher than the upper CI limit.
-                                       Please change the value of the CI limits
-                                       in the settings panel.")
+              plotsPredictions$setError(gettext("The lower CI limit is higher than the upper CI limit. Please, change the value of the CI limits in the settings panel."))
 
               return()
             }
