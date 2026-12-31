@@ -18,6 +18,7 @@
 
 
 ## Fixed
+* Make learning-analysis explanations translatable as complete messages, align prediction guidance with the actual controls and predicted data, and correct missing observed-data guidance, plot/interval selection, and unused formatting arguments.
 - Localize learning-analysis selectors, standalone plot labels and validation messages.
 
 * Binomial Estimation now preserves the probability label on sequential interval plots during code coverage runs.
