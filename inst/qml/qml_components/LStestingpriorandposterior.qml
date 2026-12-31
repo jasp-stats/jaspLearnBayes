@@ -58,7 +58,7 @@ Section
 					{
 						name:	"priorDistributionPlotConditionalPointEstimateType"
 						label:	""
-						values:	["mean", "median", "mode"]
+						values:	[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -73,7 +73,7 @@ Section
 					{
 						name:	"priorDistributionPlotConditionalCiType"
 						label:	""
-						values:	["central", "HPD", "custom"]
+						values:	[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }]
 						id:		plotsPriorTypeCI
 					}
 				}
@@ -167,7 +167,7 @@ Section
 					{
 						name:	"priorDistributionPlotMarginalPointEstimateType"
 						label:	""
-						values:	["mean", "median", "mode"]
+						values:	[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -182,7 +182,7 @@ Section
 					{
 						name:		"priorDistributionPlotMarginalCiType"
 						label:		""
-						values:		["central", "HPD", "custom"]
+						values:		[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }]
 						id:			plotsPriorMarginalType
 					}
 				}
@@ -265,7 +265,7 @@ Section
 					{
 						name:	"posteriorDistributionPlotConditionalPointEstimateType"
 						label:	""
-						values:	["mean", "median", "mode"]
+						values:	[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -280,7 +280,7 @@ Section
 					{
 						name:	"posteriorDistributionPlotConditionalCiType"
 						label:	""
-						values:	["central", "HPD", "custom","support"]
+						values:	[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }, { value: "support", label: qsTr("Support") }]
 						id:		posteriorDistributionPlotConditionalCiType
 					}
 				}
@@ -387,7 +387,7 @@ Section
 					{
 						name:		"posteriorDistributionPlotMarginalPointEstimateType"
 						label:		""
-						values:		["mean", "median", "mode"]
+						values:		[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -402,7 +402,7 @@ Section
 					{
 						name:		"posteriorDistributionPlotMarginalCiType"
 						label:		""
-						values:		["central", "HPD", "custom","support"]
+						values:		[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }, { value: "support", label: qsTr("Support") }]
 						id:			plotsPosteriorMarginalType
 					}
 				}

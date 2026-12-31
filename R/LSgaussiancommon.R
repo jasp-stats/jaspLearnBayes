@@ -80,7 +80,7 @@
     return()
 
   if (is.null(jaspResults[["summaryContainer"]])) {
-    summaryContainer <- createJaspContainer("Data Input")
+    summaryContainer <- createJaspContainer(gettext("Data Input"))
     summaryContainer$position <- 1
     jaspResults[["summaryContainer"]] <- summaryContainer
   } else{
@@ -505,7 +505,7 @@
 }
 .dataObservedGaussianLS     <- function(data) {
 
-  dat   <- data.frame(x = data$mean, y = 0, g = "Sample proportion")
+  dat   <- data.frame(x = data$mean, y = 0, g = gettext("Sample mean"))
 
   return(dat)
 }

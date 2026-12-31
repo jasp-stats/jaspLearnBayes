@@ -41,7 +41,7 @@ Section
 		{
 			label:		qsTr("Type")
 			name:		"sequentialAnalysisPointEstimatePlotType"
-			values:		["mean", "median", "mode"]
+			values:		[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 		}
 
 		CheckBox
@@ -55,7 +55,7 @@ Section
 			{
 				name:			"sequentialAnalysisPointEstimatePlotCiType"
 				label:			""
-				values:			["central", "HPD", "support"]
+				values:			[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "support", label: qsTr("Support") }]
 				id:				plotsIterativeOverlyingType
 			}
 		}

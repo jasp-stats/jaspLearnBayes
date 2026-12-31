@@ -58,7 +58,7 @@ Section
 					{
 						name:		"priorPredictivePerformanceDistributionPlotConditionalPointEstimateType"
 						label:		""
-						values:		["mean", "median", "mode"]
+						values:		[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -73,7 +73,7 @@ Section
 					{
 						name:		"priorPredictivePerformanceDistributionPlotConditionalCiType"
 						label:		""
-						values:		["central", "HPD", "custom"]
+						values:		[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }]
 						id:			plotsPredictionTypeCI
 					}
 				}
@@ -167,7 +167,7 @@ Section
 					{
 						name:		"priorPredictivePerformanceDistributionPlotMarginalPointEstimateType"
 						label:		""
-						values:		["mean", "median", "mode"]
+						values:		[{ value: "mean", label: qsTr("Mean") }, { value: "median", label: qsTr("Median") }, { value: "mode", label: qsTr("Mode") }]
 					}
 				}
 
@@ -182,7 +182,7 @@ Section
 					{
 						name:		"priorPredictivePerformanceDistributionPlotMarginalCiType"
 						label:		""
-						values:		["central", "HPD", "custom"]
+						values:		[{ value: "central", label: qsTr("Central") }, { value: "HPD", label: qsTr("HPD") }, { value: "custom", label: qsTr("Custom") }]
 						id:			plotsPredictionMarginalTypeCI
 					}
 				}

@@ -1000,7 +1000,7 @@ model{
     ) +
     ggplot2::scale_y_continuous(
       gettext("Sensitivity"), limits=c(0, 1),
-      sec.axis = ggplot2::sec_axis(rev, name = "Specificity")
+      sec.axis = ggplot2::sec_axis(rev, name = gettext("Specificity"))
     ) +
     ggplot2::scale_fill_manual (name = "", values = .bcGetColors(options)[["values"]], breaks = .bcGetColors(options)[["breaks"]], labels = .bcGetColors(options)[["labels"]]) +
     jaspGraphs::themeJaspRaw(legend.position = "bottom") +
