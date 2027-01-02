@@ -19,6 +19,9 @@
 
 #' Game of Skill
 #'
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 LSgameofskill <- function(
           data = NULL,
           version = "1",
@@ -27,9 +30,15 @@ LSgameofskill <- function(
           players = list(list(levels = list("Prior skill parameter", "Points gained"), name = " 1", values = list(1, 0)), list(levels = list("Prior skill parameter", "Points gained"), name = " 2", values = list(1, 0))),
           plotHeight = 320,
           plotWidth = 480,
-          pointsToWin = 2) {
+          pointsToWin = 2,
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to LSgameofskill must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("LSgameofskill has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

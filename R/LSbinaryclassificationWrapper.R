@@ -19,6 +19,9 @@
 
 #' Binary Classification
 #'
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 LSbinaryclassification <- function(
           data = NULL,
           version = "1",
@@ -100,9 +103,15 @@ LSbinaryclassification <- function(
           varyingThresholdBurnin = 500,
           varyingThresholdChains = 2,
           varyingThresholdSamples = 1000,
-          varyingThresholdThinning = 1) {
+          varyingThresholdThinning = 1,
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to LSbinaryclassification must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("LSbinaryclassification has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

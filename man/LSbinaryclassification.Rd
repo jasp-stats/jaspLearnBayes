@@ -85,8 +85,13 @@ LSbinaryclassification(
   varyingThresholdBurnin = 500,
   varyingThresholdChains = 2,
   varyingThresholdSamples = 1000,
-  varyingThresholdThinning = 1
+  varyingThresholdThinning = 1,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Binary Classification

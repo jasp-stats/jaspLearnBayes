@@ -23,8 +23,13 @@ LSBuffonsneedlemanipulation(
   priorPosteriorPiLegend = FALSE,
   priorPosteriorProportion = FALSE,
   priorPosteriorProportionCi = FALSE,
-  priorPosteriorProportionLegend = FALSE
+  priorPosteriorProportionLegend = FALSE,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Manipulating Buffon's Needle
